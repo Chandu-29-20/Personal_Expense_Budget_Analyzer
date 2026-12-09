@@ -1,0 +1,9 @@
+Transaction_ID,Date,Description,Amount,Transaction_Type,Payment_Method,Account,Description_Clean,Category,Month,Is_Expense,Signed_Amount,Outlier_Flag
+TXN0603,2025-08-06,spotify,145697.0,Debit,Credit Card,Savings,spotify,Subscriptions,2025-08,True,-145697.0,True
+TXN0370,2025-11-07,Monthly Rent,129176.0,Debit,Net Banking,Current,monthly rent,Rent,2025-11,True,-129176.0,True
+TXN1485,2025-02-06,IRCTC,121251.0,Debit,Debit Card,Current,irctc,Transport,2025-02,True,-121251.0,True
+TXN0328,2025-10-13,POS-Movie Tickets,120108.0,Debit,Net Banking,Savings,movie tickets,Entertainment,2025-10,True,-120108.0,True
+TXN1250,2025-10-08,TXN-Hospital,117648.0,Debit,Credit Card,Savings,hospital,Healthcare,2025-10,True,-117648.0,True
+TXN0918,2025-01-06,POS-Movie Tickets,114925.0,Debit,Credit Card,Savings,movie tickets,Entertainment,2025-01,True,-114925.0,True
+TXN0587,2025-09-21,UPI/Spotify/Payment,102722.0,Debit,Net Banking,Current,spotify,Subscriptions,2025-09,True,-102722.0,True
+TXN0762,2025-12-25,,18420.05,Debit,UPI,Current,,Other Expense,2025-12,True,-18420.05,True

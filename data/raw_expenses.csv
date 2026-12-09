@@ -1,0 +1,1516 @@
+Transaction_ID,Date,Description,Amount,Transaction_Type,Payment_Method,Account
+TXN0052,09-04-2025,restaurant,1223.47,Debit,Credit Card,Current
+TXN0169,09/28/2025,bmtc,1472.75,Debit,UPI,Savings
+TXN1469,19-11-2025,Bank Interest transaction,27174.98,Credit,Credit Card,Savings
+TXN0927,09/06/2025,TXN-Internet Bill,3298.42,Debit,UPI,Savings
+TXN0423,09/24/2025,BESCOM,4037.76,Debit,Net Banking,Current
+TXN1091,10/12/2025,TXN-BESCOM,3721.35,Debit,Credit Card,Savings
+TXN0586,2025-03-21,POS-Myntra,8767.57,Debit,Net Banking,Current
+TXN0221,08/05/2025,TXN-Freelance Payment,48307.12,Credit,Credit Card,Savings
+TXN1468,05/27/2025,Swiggy transaction,692.61,Debit,UPI,Savings
+TXN1441,2025-09-06,Restaurant transaction,1605.79,Debit,Net Banking,Savings
+TXN1147,28-08-2025,UPI/IRCTC/Payment,754.1,Debit,UPI,Savings
+TXN0050,02-02-2025,water bill,598.72,Debit,Net Banking,Current
+TXN0536,2025-12-08,TXN-Monthly Rent,21255.9,Debit,Credit Card,Savings
+TXN0176,24/05/2025,Myntra transaction,9765.77,Debit,Credit Card,Savings
+TXN1076,02-07-2025,POS-Netflix,233.02,Debit,Credit Card,Current
+TXN0406,19-05-2025,TXN-Monthly Rent,23844.24,Debit,Net Banking,Savings
+TXN0847,2025-06-24,Payment to BESCOM,3555.34,Debit,Credit Card,Savings
+TXN0599,2025-11-24,NETFLIX,1459.48,Debit,Net Banking,Savings
+TXN1494,07/07/2025,TXN-Swiggy,1196.38,Debit,Debit Card,Savings
+TXN0939,2025-12-19,OLA,2403.22,Debit,Net Banking,Savings
+TXN1486,16/05/2025,POS-Salon,2329.88,Debit,Net Banking,Savings
+TXN0204,04-01-2025,salon,1885.97,Debit,Net Banking,Savings
+TXN1035,20/08/2025,Uber,3252.21,Debit,Net Banking,Current
+TXN0298,05/01/2025,TXN-DMart,326.56,Debit,Net Banking,Current
+TXN0454,,Refund,43342.17,Credit,Credit Card,Savings
+TXN0368,01/10/2025,Payment to Refund,27121.04,Credit,Net Banking,Current
+TXN0942,07/15/2025,UPI/DMart/Payment,2323.57,Debit,Debit Card,Savings
+TXN0238,21/02/2025,Bank Interest transaction,34619.55,Credit,Debit Card,Savings
+TXN1165,2025-04-10,POS-Swiggy,1554.47,Debit,UPI,Current
+TXN0678,07-01-2025,UPI/Apollo Pharmacy/Payment,5301.66,Debit,Net Banking,Savings
+TXN0124,2025-06-12,UPI/Medical Store/Payment,3946.57,Debit,Net Banking,Current
+TXN0707,2025-02-27,Payment to Reliance Fresh,204.94,Debit,UPI,Current
+TXN0603,06/08/2025,spotify,145697.0,Debit,Credit Card,Savings
+TXN0463,29/07/2025,TXN-Monthly Rent,18394.72,Debit,UPI,Current
+TXN0911,28/04/2025,POS-Monthly Salary,31152.92,Credit,Credit Card,Savings
+TXN1342,21-05-2025,Payment to IRCTC,2171.18,Debit,Net Banking,Savings
+TXN1297,04/30/2025,TXN-Course Fee,5718.38,Debit,UPI,Savings
+TXN0077,16-09-2025,Ola,77.46,Debit,UPI,Savings
+TXN1170,30-12-2025,monthly rent,8758.11,Debit,Credit Card,Current
+TXN1135,2025-07-30,ZOMATO,211.25,Debit,Debit Card,Current
+TXN0487,2025-07-01,House Rent,10998.58,Debit,Debit Card,Savings
+TXN0462,06-08-2025,DMART,3013.9,Debit,Net Banking,Savings
+TXN1336,08/06/2025,Payment to Water Bill,4564.69,Debit,UPI,Savings
+TXN1312,2025-02-19,POS-Monthly Salary,34614.29,Credit,Net Banking,Savings
+TXN1484,25-01-2025,Water Bill transaction,3274.66,Debit,UPI,Current
+TXN0839,27-06-2025,Payment to Udemy,2938.43,Debit,Debit Card,Current
+TXN0782,,UPI/Refund/Payment,24494.05,Credit,UPI,Current
+TXN0343,2025-12-18,POS-IRCTC,1922.15,Debit,Credit Card,Current
+TXN1098,19-01-2025,UPI/Restaurant/Payment,387.98,Debit,Debit Card,Savings
+TXN1383,2025-03-22,UPI/Ola/Payment,2794.79,Debit,Credit Card,Current
+TXN0071,13-10-2025,Hospital transaction,5311.35,Debit,Credit Card,Savings
+TXN1217,2025-06-17,TXN-Movie Tickets,1478.99,Debit,Credit Card,Current
+TXN0991,27-09-2025,REFUND,8782.28,Credit,Credit Card,Current
+TXN1463,2025-09-17,Payment to Salon,2439.11,Debit,Net Banking,Current
+TXN1289,10-12-2025,BESCOM,427.72,Debit,UPI,Current
+TXN0544,09/03/2025,TXN-Refund,38880.72,Credit,Net Banking,Current
+TXN0943,12/11/2025,POS-Monthly Rent,9149.41,Debit,Net Banking,Current
+TXN0904,2025-11-08,MOVIE TICKETS,1210.77,Debit,Debit Card,Current
+TXN0417,03/10/2025,HOSPITAL,5000.65,Debit,Debit Card,Savings
+TXN1316,20-07-2025,TXN-Bank Interest,54622.8,Credit,UPI,Current
+TXN0965,2025-05-29,TXN-Freelance Payment,6029.28,Credit,Credit Card,Savings
+TXN0125,2025-06-18,Bank Interest transaction,10967.55,Credit,Credit Card,Savings
+TXN0494,28/05/2025,House Rent,15048.61,Debit,Net Banking,Savings
+TXN1014,11/04/2025,Payment to Udemy,1637.89,Debit,Debit Card,Current
+TXN0424,2025-09-27,REFUND,48072.46,Credit,UPI,Savings
+TXN0619,2025-07-04,UPI/Zomato/Payment,1203.44,Debit,Debit Card,Current
+TXN1049,03/28/2025,monthly rent,19563.87,Debit,Debit Card,Savings
+TXN0789,01/20/2025,POS-BMTC,2044.14,Debit,Credit Card,Current
+TXN1277,09/11/2025,POS-Hospital,1893.28,Debit,Net Banking,Current
+TXN0621,23/09/2025,TXN-Netflix,228.38,Debit,Credit Card,Savings
+TXN0893,2025-10-17,POS-DMart,998.39,Debit,Debit Card,Savings
+TXN1358,01/19/2025,UPI/IRCTC/Payment,1673.53,Debit,Net Banking,Savings
+TXN0068,02/14/2025,Udemy transaction,2576.38,Debit,Debit Card,Current
+TXN0768,27/07/2025,POS-Internet Bill,2873.68,Debit,Credit Card,Savings
+TXN1481,2025-09-21,Payment to Apollo Pharmacy,5968.43,Debit,Debit Card,Savings
+TXN1068,29-04-2025,Payment to Salon,221.66,Debit,Net Banking,Savings
+TXN0290,2025-05-25,course fee,2454.18,Debit,Debit Card,Savings
+TXN1236,08/08/2025,MYNTRA,2259.55,Debit,Net Banking,Savings
+TXN0825,06/05/2025,MONTHLY RENT,22691.68,Debit,Credit Card,Current
+TXN1094,03/29/2025,ZOMATO,750.53,Debit,UPI,Savings
+TXN0241,02/22/2025,TXN-BMTC,3176.74,Debit,Debit Card,Savings
+TXN0620,2025-08-24,BMTC transaction,3937.13,Debit,Credit Card,Savings
+TXN1182,2025-06-09,BEAUTY STORE,2024.99,Debit,UPI,Savings
+TXN0572,09/01/2025,POS-Flipkart,798.83,Debit,Net Banking,Savings
+TXN0889,2025-05-04,house rent,24229.22,Debit,Debit Card,Savings
+TXN0986,05/10/2025,APOLLO PHARMACY,1419.33,Debit,Net Banking,Current
+TXN1152,02/03/2025,Payment to Refund,58788.98,Credit,UPI,Current
+TXN0498,08/03/2025,FLIPKART,4439.85,Debit,Net Banking,Savings
+TXN0272,13/02/2025,Apollo Pharmacy transaction,5869.61,Debit,Debit Card,Current
+TXN0307,07/16/2025,DMart transaction,4998.64,Debit,Debit Card,Current
+TXN1175,16/04/2025,FREELANCE PAYMENT,50764.97,Credit,UPI,Current
+TXN0354,16/02/2025,Hospital,3804.61,Debit,Debit Card,Savings
+TXN0352,08/06/2025,Course Fee,5616.04,Debit,Net Banking,Savings
+TXN0480,2025-11-09,Payment to Beauty Store,113.43,Debit,Debit Card,Current
+TXN0812,2025-06-13,SALON,2912.48,Debit,Debit Card,Current
+TXN0030,06-11-2025,DMART,350.3,Debit,UPI,Current
+TXN1459,2025-07-22,UPI/Myntra/Payment,9211.73,Debit,Credit Card,Current
+TXN0924,14-08-2025,MONTHLY RENT,16039.16,Debit,UPI,Savings
+TXN1191,11/12/2025,UPI/House Rent/Payment,24099.61,Debit,Debit Card,Savings
+TXN0066,07/06/2025,POS-Monthly Salary,41839.7,Credit,Debit Card,Current
+TXN1051,28-03-2025,UPI/BigBasket/Payment,3638.35,Debit,UPI,Savings
+TXN0142,2025-02-06,POS-Udemy,7448.05,Debit,Net Banking,Current
+TXN0874,2025-11-01,UPI/Refund/Payment,32968.37,Credit,Debit Card,Savings
+TXN1121,2025-08-15,POS-Movie Tickets,292.95,Debit,Credit Card,Savings
+TXN0568,21-04-2025,POS-Water Bill,4784.21,Debit,Net Banking,Current
+TXN1451,01/20/2025,POS-House Rent,"₹15,935.30",Debit,UPI,Current
+TXN1284,2025-02-15,BEAUTY STORE,1435.04,Debit,Credit Card,Current
+TXN1471,07/08/2025,BESCOM,4654.0,Debit,Credit Card,Current
+TXN0317,06/03/2025,TXN-Reliance Fresh,2591.19,Debit,Credit Card,Savings
+TXN0491,2025-05-30,Course Fee,1994.75,Debit,Net Banking,Savings
+TXN0722,08/10/2025,Monthly Rent,20153.71,Debit,UPI,Savings
+TXN1337,28-12-2025,Books,7780.8,Debit,Net Banking,Current
+TXN0971,12/27/2025,Monthly Rent,9489.93,Debit,Credit Card,Current
+TXN1141,26/05/2025,BESCOM transaction,2045.68,Debit,Net Banking,Current
+TXN1262,10/02/2025,POS-Zomato,1505.38,Debit,UPI,Current
+TXN0185,2025-04-06,REFUND,33178.99,Credit,Debit Card,Savings
+TXN1361,31-03-2025,Payment to BigBasket,4784.29,Debit,Net Banking,Current
+TXN1036,08/09/2025,Movie Tickets,652.27,Debit,Net Banking,Current
+TXN0725,03/01/2025,Salon transaction,638.02,Debit,Debit Card,Current
+TXN0275,2025-08-01,Internet Bill transaction,4966.93,Debit,Credit Card,Savings
+TXN0045,22/03/2025,Salon,2162.89,Debit,UPI,Current
+TXN0060,2025-06-28,freelance payment,2370.04,Credit,Debit Card,Current
+TXN1055,10-11-2025,amazon,4780.89,Debit,Credit Card,Current
+TXN0811,18-09-2025,Payment to Course Fee,2803.96,Debit,Net Banking,Current
+TXN0024,06-12-2025,UPI/Water Bill/Payment,1432.82,Debit,UPI,Savings
+TXN0579,18-10-2025,UPI/Internet Bill/Payment,4149.78,Debit,Credit Card,Current
+TXN1232,25-09-2025,Payment to Zomato,415.47,Debit,Net Banking,Current
+TXN0248,15-03-2025,Medical Store transaction,5038.09,Debit,Debit Card,Savings
+TXN0757,05/02/2025,MONTHLY RENT,21609.97,Debit,Net Banking,Current
+TXN0116,27/05/2025,UPI/House Rent/Payment,20341.25,Debit,Net Banking,Current
+TXN0434,05/23/2025,UPI/Apollo Pharmacy/Payment,3507.17,Debit,Debit Card,Current
+TXN0355,27-08-2025,INTERNET BILL,2704.79,Debit,UPI,Savings
+TXN1396,01/12/2025,TXN-Spotify,1163.09,Debit,UPI,Savings
+TXN0375,2025-01-25,UPI/DMart/Payment,3459.69,Debit,UPI,Current
+TXN0753,2025-08-21,Refund,21362.3,Credit,UPI,Current
+TXN1199,26/06/2025,POS-Spotify,860.95,Debit,UPI,Current
+TXN0079,2025-08-13,Hospital transaction,807.21,Debit,Debit Card,Savings
+TXN0271,27-04-2025,TXN-Monthly Rent,24374.78,Debit,Credit Card,Current
+TXN1398,02/17/2025,HOUSE RENT,8209.26,Debit,Debit Card,Current
+TXN0240,09-04-2025,Payment to Medical Store,3654.4,Debit,UPI,Current
+TXN0351,2025-02-03,COURSE FEE,1291.36,Debit,Debit Card,Current
+TXN0016,20/02/2025,Course Fee transaction,3244.96,Debit,Net Banking,Current
+TXN1193,07/15/2025,TXN-Internet Bill,2264.55,Debit,Net Banking,Current
+TXN0359,23-04-2025,course fee,4899.04,Debit,Debit Card,Savings
+TXN0304,2025-06-26,TXN-Movie Tickets,1273.66,Debit,Net Banking,Current
+TXN0416,04/04/2025,Payment to Freelance Payment,6848.61,Credit,Net Banking,Current
+TXN0433,19/12/2025,Hospital,4510.9,Debit,Debit Card,Current
+TXN0278,16-02-2025,Water Bill transaction,3258.17,Debit,UPI,Savings
+TXN0615,2025-10-01,DMART,4707.52,Debit,Net Banking,Current
+TXN1213,2025-08-02,Monthly Salary transaction,1567.77,Credit,Net Banking,Savings
+TXN0539,03/08/2025,salon,2419.58,Debit,Credit Card,Savings
+TXN1001,11/09/2025,Movie Tickets,943.57,Debit,Net Banking,Savings
+TXN0372,09/30/2025,Payment to Zomato,501.75,Debit,UPI,Savings
+TXN0629,2025-12-10,TXN-Medical Store,834.18,Debit,Net Banking,Savings
+TXN1264,10/06/2025,Salon transaction,1900.69,Debit,Debit Card,Savings
+TXN0452,16/05/2025,Payment to Uber,642.17,Debit,Credit Card,Savings
+TXN1401,06/05/2025,RELIANCE FRESH,2266.54,Debit,Net Banking,Current
+TXN1074,08/14/2025,POS-Medical Store,855.76,Debit,Net Banking,Savings
+TXN1031,11/04/2025,Ola,1100.78,Debit,Net Banking,Savings
+TXN0967,2025-09-29,freelance payment,30656.89,Credit,Net Banking,Current
+TXN0486,30-12-2025,TXN-Apollo Pharmacy,5485.22,Debit,UPI,Current
+TXN1464,12/06/2025,Monthly Salary transaction,12428.23,Credit,Credit Card,Savings
+TXN0773,25-01-2025,POS-Water Bill,4397.38,Debit,Credit Card,Current
+TXN0977,23/05/2025,UPI/Spotify/Payment,1489.02,Debit,Credit Card,Current
+TXN0975,15/07/2025,Payment to Salon,2632.68,Debit,Debit Card,Current
+TXN1011,09-09-2025,POS-Ola,2491.3,Debit,Net Banking,Current
+TXN0044,03/04/2025,RESTAURANT,1649.38,Debit,Debit Card,Current
+TXN0427,19-03-2025,APOLLO PHARMACY,3186.09,Debit,Debit Card,Current
+TXN0850,01/26/2025,dmart,4370.74,Debit,Credit Card,Savings
+TXN1373,15-09-2025,Payment to BigBasket,3409.15,Debit,Credit Card,Savings
+TXN0507,2025-05-12,Payment to Water Bill,1155.06,Debit,Credit Card,Current
+TXN0102,16-09-2025,POS-Uber,2384.03,Debit,UPI,Savings
+TXN1103,09/05/2025,TXN-Salon,2250.96,Debit,UPI,Savings
+TXN0108,31/05/2025,TXN-Netflix,858.03,Debit,Net Banking,Current
+TXN1069,23-09-2025,Hospital transaction,4812.41,Debit,Credit Card,Savings
+TXN1205,2025-05-05,myntra,7568.05,Debit,Credit Card,Savings
+TXN0431,2025-04-14,freelance payment,22928.19,Credit,Debit Card,Current
+TXN0840,2025-10-21,Ola,601.62,Debit,Net Banking,Current
+TXN1002,2025-05-31,house rent,10584.42,Debit,UPI,Current
+TXN1288,2025-03-25,POS-Swiggy,134.2,Debit,Net Banking,Savings
+TXN1180,2025-01-21,TXN-BMTC,2153.06,Debit,UPI,Savings
+TXN0712,10/15/2025,amazon,1099.1,Debit,Debit Card,Savings
+TXN0129,2025-05-08,TXN-Myntra,5812.59,Debit,UPI,Savings
+TXN1455,18/12/2025,TXN-Flipkart,5071.73,Debit,Credit Card,Current
+TXN1448,22-06-2025,irctc,1860.94,Debit,UPI,Current
+TXN0694,01-12-2025,POS-Spotify,1404.84,Debit,Debit Card,Current
+TXN0530,01/11/2025,UPI/Freelance Payment/Payment,15935.69,Credit,Net Banking,Current
+TXN0665,22-03-2025,house rent,9045.79,Debit,Debit Card,Savings
+TXN1482,23/11/2025,uber,59.15,Debit,Net Banking,Current
+TXN0865,12-04-2025,Payment to Myntra,4550.27,Debit,Net Banking,Savings
+TXN1384,09/25/2025,POS-Netflix,513.06,Debit,Debit Card,Current
+TXN0033,09/27/2025,Restaurant transaction,1481.82,Debit,Credit Card,Current
+TXN0675,2025-02-14,TXN-Course Fee,5670.53,Debit,Net Banking,Savings
+TXN0472,2025-09-24,salon,1407.43,Debit,Net Banking,Current
+TXN0382,09/10/2025,TXN-Water Bill,3155.51,Debit,Net Banking,Current
+TXN1164,2025-05-09,TXN-Zomato,1582.4,Debit,Net Banking,Current
+TXN0452,16/05/2025,Payment to Uber,642.17,Debit,Credit Card,Savings
+TXN1304,15-07-2025,UPI/Water Bill/Payment,603.11,Debit,Net Banking,Current
+TXN0232,25-03-2025,BIGBASKET,4167.0,Debit,Credit Card,Savings
+TXN0817,12/16/2025,BESCOM,985.06,Debit,UPI,Savings
+TXN0527,05-02-2025,UPI/Monthly Salary/Payment,38754.07,Credit,Debit Card,Current
+TXN1465,11/25/2025,Books,757.93,Debit,Debit Card,Current
+TXN0990,2025-10-16,UPI/Restaurant/Payment,1853.24,Debit,UPI,Current
+TXN0164,2025-12-08,POS-Internet Bill,1842.32,Debit,Net Banking,Current
+TXN1084,01/18/2025,POS-BESCOM,3289.53,Debit,Credit Card,Savings
+TXN1179,2025-09-07,POS-House Rent,17553.88,Debit,Credit Card,Savings
+TXN1145,28/10/2025,Flipkart transaction,1982.76,Debit,Credit Card,Savings
+TXN1220,2025-09-11,swiggy,752.96,Debit,Net Banking,Current
+TXN0262,2025-02-08,Payment to Restaurant,925.46,Debit,UPI,Savings
+TXN0590,30-03-2025,Payment to Myntra,6572.65,Debit,Credit Card,Current
+TXN0651,26/09/2025,House Rent transaction,11804.9,Debit,Credit Card,Current
+TXN0859,2025-03-14,Payment to Bank Interest,52053.1,Credit,Net Banking,Current
+TXN1201,11/26/2025,Flipkart,1908.01,Debit,UPI,Current
+TXN0820,11/09/2025,Uber,709.82,Debit,Debit Card,Current
+TXN0193,08/08/2025,POS-Monthly Salary,110979.0,Credit,Net Banking,Savings
+TXN1186,22/05/2025,water bill,3734.86,Debit,UPI,Current
+TXN0325,04/13/2025,Payment to IRCTC,588.67,Debit,Net Banking,Current
+TXN0482,25-01-2025,DMart transaction,4344.89,Debit,Credit Card,Current
+TXN0064,20/06/2025,Payment to IRCTC,852.09,Debit,Credit Card,Savings
+TXN1102,05/07/2025,UDEMY,371.85,Debit,Debit Card,Current
+TXN0245,2025-06-12,UPI/Internet Bill/Payment,4472.21,Debit,Net Banking,Current
+TXN0974,09-07-2025,Zomato transaction,949.68,Debit,Net Banking,Savings
+TXN0925,29-05-2025,Payment to Internet Bill,749.86,Debit,Credit Card,Savings
+TXN0366,07/01/2025,House Rent transaction,19681.81,Debit,Credit Card,Current
+TXN0523,2025-08-11,UPI/Apollo Pharmacy/Payment,2011.54,Debit,UPI,Current
+TXN0932,2025-02-11,POS-Ola,1741.39,Debit,Credit Card,Current
+TXN0483,21-10-2025,apollo pharmacy,2143.44,Debit,Credit Card,Savings
+TXN0926,20/10/2025,UPI/Bank Interest/Payment,38697.3,Credit,Debit Card,Savings
+TXN0199,2025-01-10,Zomato transaction,1903.38,Debit,Credit Card,Current
+TXN1221,2025-02-13,POS-Beauty Store,1662.24,Debit,Credit Card,Current
+TXN1285,10-04-2025,Payment to Netflix,634.26,Debit,Net Banking,Savings
+TXN0260,07/01/2025,Movie Tickets,1087.12,Debit,Debit Card,Savings
+TXN0567,11/06/2025,SALON,1480.55,Debit,UPI,Current
+TXN0219,15/07/2025,Payment to Netflix,1070.05,Debit,Net Banking,Current
+TXN0465,2025-06-20,Payment to Amazon,9341.55,Debit,Debit Card,Savings
+TXN0031,06-08-2025,TXN-BMTC,1826.53,Debit,Debit Card,Savings
+TXN0057,25/12/2025,Freelance Payment,2905.8,Credit,Credit Card,Savings
+TXN1224,06/27/2025,House Rent transaction,9587.94,Debit,Debit Card,Savings
+TXN0894,2025-02-21,Payment to Reliance Fresh,3416.46,Debit,UPI,Savings
+TXN0922,30/08/2025,POS-Amazon,1783.94,Debit,Debit Card,Current
+TXN0515,12-09-2025,House Rent,8335.08,Debit,UPI,Savings
+TXN1371,11/28/2025,IRCTC transaction,366.71,Debit,Debit Card,Current
+TXN0744,16-10-2025,UDEMY,7635.39,Debit,Credit Card,Current
+TXN1047,09/12/2025,TXN-Swiggy,1084.98,Debit,UPI,Savings
+TXN0863,11/20/2025,medical store,3938.02,Debit,UPI,Current
+TXN1162,03/11/2025,POS-Hospital,3823.91,Debit,UPI,Savings
+TXN1250,08-10-2025,TXN-Hospital,117648.0,Debit,Credit Card,Savings
+TXN0414,2025-09-22,POS-Salon,1827.35,Debit,Credit Card,Savings
+TXN1177,28-10-2025,POS-BMTC,3419.7,Debit,Net Banking,Current
+TXN0655,03-05-2025,Payment to Myntra,1556.29,Debit,Debit Card,Savings
+TXN1054,2025-05-28,POS-Amazon,7453.83,Debit,Debit Card,Current
+TXN0853,10/16/2025,House Rent transaction,18210.36,Debit,UPI,Current
+TXN0100,20-07-2025,house rent,13453.26,Debit,Credit Card,Savings
+TXN1321,06/23/2025,Freelance Payment transaction,46545.84,Credit,UPI,Savings
+TXN0310,14-06-2025,COURSE FEE,6129.53,Debit,Debit Card,Savings
+TXN0276,17-08-2025,hospital,1592.64,Debit,UPI,Savings
+TXN1126,20-01-2025,House Rent transaction,14839.56,Debit,Credit Card,Current
+TXN1390,04/17/2025,POS-Monthly Rent,15308.83,Debit,UPI,Savings
+TXN0616,15/08/2025,TXN-Course Fee,839.23,Debit,Debit Card,Savings
+TXN0844,05/09/2025,medical store,4411.89,Debit,Debit Card,Current
+TXN0637,13/03/2025,Water Bill,4730.84,Debit,Debit Card,Current
+TXN0589,2025-07-17,POS-Beauty Store,2943.67,Debit,UPI,Current
+TXN0381,11-04-2025,UPI/BMTC/Payment,1484.18,Debit,Net Banking,Savings
+TXN0597,01-12-2025,UPI/BMTC/Payment,2804.81,Debit,Credit Card,Current
+TXN0983,08/03/2025,Payment to Hospital,4761.18,Debit,UPI,Current
+TXN1178,17/04/2025,POS-Ola,297.48,Debit,Debit Card,Current
+TXN0848,07-11-2025,TXN-Monthly Rent,24636.73,Debit,Debit Card,Current
+TXN0237,25/07/2025,Payment to Salon,2062.63,Debit,UPI,Savings
+TXN1056,2025-08-16,POS-House Rent,13944.95,Debit,Debit Card,Savings
+TXN1079,08/01/2025,UBER,2720.13,Debit,Credit Card,Current
+TXN1461,07/08/2025,Bank Interest,24751.26,Credit,Credit Card,Savings
+TXN0888,12/02/2025,POS-BigBasket,3307.88,Debit,Credit Card,Current
+TXN0479,2025-11-05,Salon,1072.07,Debit,Credit Card,Current
+TXN0209,06/28/2025,Udemy transaction,6618.92,Debit,Net Banking,Current
+TXN0395,12/01/2025,POS-Beauty Store,2469.51,Debit,UPI,Savings
+TXN0797,11/05/2025,POS-House Rent,18590.43,Debit,Net Banking,Savings
+TXN0362,01/14/2025,Medical Store,3747.7,Debit,Debit Card,Savings
+TXN0059,11-02-2025,Payment to Uber,1785.38,Debit,Net Banking,Savings
+TXN0311,03/24/2025,Payment to Internet Bill,1462.54,Debit,Debit Card,Savings
+TXN0868,27/11/2025,Payment to House Rent,14386.43,Debit,Net Banking,Current
+TXN0412,25-03-2025,IRCTC,1055.83,Debit,Debit Card,Current
+TXN1393,02/05/2025,TXN-Udemy,4845.2,Debit,UPI,Savings
+TXN1204,08-04-2025,POS-House Rent,22653.78,Debit,Net Banking,Current
+TXN0731,15-02-2025,POS-Course Fee,3858.15,Debit,Credit Card,Current
+TXN1223,2025-10-06,UPI/Reliance Fresh/Payment,4146.1,Debit,UPI,Savings
+TXN0345,2025-03-02,POS-Zomato,465.35,Debit,Debit Card,Current
+TXN1299,2025-10-13,POS-Refund,3244.35,Credit,Credit Card,Current
+TXN0869,06/11/2025,UPI/Amazon/Payment,6596.02,Debit,UPI,Savings
+TXN1167,30-12-2025,monthly rent,10301.02,Debit,UPI,Current
+TXN1171,2025-12-08,hospital,1644.06,Debit,Net Banking,Current
+TXN0716,2025-01-21,House Rent,23461.92,Debit,Debit Card,Savings
+TXN0234,19/01/2025,Payment to Salon,1228.68,Debit,Credit Card,Current
+TXN0632,17-07-2025,TXN-Monthly Rent,24699.62,Debit,UPI,Current
+TXN0197,16-10-2025,BEAUTY STORE,1447.55,Debit,UPI,Savings
+TXN1275,30/10/2025,Monthly Rent,13190.28,Debit,Credit Card,Current
+TXN0082,04/06/2025,Payment to Movie Tickets,881.34,Debit,Net Banking,Current
+TXN1420,19-06-2025,,2061.58,Debit,Debit Card,Savings
+TXN1088,12/08/2025,UPI/House Rent/Payment,11016.29,Debit,Debit Card,Savings
+TXN1169,05/02/2025,Payment to Monthly Rent,8227.84,Debit,Net Banking,Current
+TXN0112,03/01/2025,POS-DMart,1451.98,Debit,Debit Card,Current
+TXN1330,2025-12-08,MEDICAL STORE,1649.79,Debit,Credit Card,Savings
+TXN0794,19-09-2025,Payment to Netflix,1017.01,Debit,Net Banking,Current
+TXN0999,2025-11-12,BIGBASKET,4286.95,Debit,Debit Card,Current
+TXN0870,01-08-2025,UPI/Beauty Store/Payment,1041.3,Debit,Debit Card,Savings
+TXN1281,29/07/2025,POS-House Rent,19063.07,Debit,UPI,Savings
+TXN1335,2025-03-02,water bill,2520.72,Debit,Debit Card,Current
+TXN0602,13-04-2025,refund,2701.95,Credit,Credit Card,Savings
+TXN0591,02/28/2025,amazon,9880.38,Debit,Debit Card,Savings
+TXN0719,2025-09-14,salon,1030.15,Debit,Credit Card,Savings
+TXN0428,05/12/2025,TXN-Netflix,542.68,Debit,Credit Card,Current
+TXN1117,11/03/2025,Ola,3512.77,Debit,UPI,Savings
+TXN0333,18-05-2025,Payment to BMTC,3710.02,Debit,Credit Card,Savings
+TXN0813,30/10/2025,Payment to Myntra,2576.34,Debit,Net Banking,Savings
+TXN0423,09/24/2025,BESCOM,4037.76,Debit,Net Banking,Current
+TXN1038,23/04/2025,Payment to Zomato,1915.14,Debit,UPI,Current
+TXN1033,2025-07-15,TXN-Zomato,1742.85,Debit,Debit Card,Savings
+TXN1090,11-12-2025,monthly salary,56274.59,Credit,UPI,Current
+TXN0440,15-01-2025,Course Fee transaction,7065.44,Debit,Debit Card,Current
+TXN0514,2025-11-09,UPI/Hospital/Payment,1409.64,Debit,UPI,Current
+TXN1418,02-09-2025,Payment to Beauty Store,938.81,Debit,Debit Card,Current
+TXN1107,10/01/2025,POS-Zomato,1510.46,Debit,Net Banking,Current
+TXN0549,07/12/2025,medical store,4908.82,Debit,Net Banking,Savings
+TXN1314,03/10/2025,SALON,738.65,Debit,Debit Card,Savings
+TXN0994,01/25/2025,POS-Freelance Payment,14336.81,Credit,Net Banking,Savings
+TXN1497,01/16/2025,Udemy transaction,5549.46,Debit,UPI,Current
+TXN0255,31/12/2025,bank interest,22553.21,Credit,Debit Card,Savings
+TXN0323,26/07/2025,Payment to Course Fee,6341.95,Debit,Credit Card,Current
+TXN1106,2025-11-16,POS-Internet Bill,4060.33,Debit,UPI,Savings
+TXN0745,24-09-2025,POS-Bank Interest,29090.16,Credit,Net Banking,Current
+TXN0938,05/02/2025,BESCOM transaction,702.59,Debit,Net Banking,Current
+TXN0680,2025-01-31,POS-DMart,4163.92,Debit,UPI,Savings
+TXN0856,27-12-2025,BigBasket transaction,711.65,Debit,Debit Card,Current
+TXN1247,02/28/2025,TXN-DMart,978.72,Debit,Credit Card,Current
+TXN0340,02-07-2025,UPI/Myntra/Payment,5972.23,Debit,Debit Card,Current
+TXN0087,03/22/2025,Uber transaction,1103.79,Debit,Net Banking,Current
+TXN1437,05/05/2025,TXN-Internet Bill,2387.01,Debit,Credit Card,Savings
+TXN0266,13-11-2025,TXN-Monthly Rent,21987.44,Debit,Debit Card,Savings
+TXN0288,2025-08-08,TXN-Medical Store,2226.04,Debit,Net Banking,Current
+TXN1499,22/08/2025,uber,1006.81,Debit,Debit Card,Savings
+TXN1053,06/01/2025,TXN-Books,573.9,Debit,Net Banking,Current
+TXN1142,04/23/2025,movie tickets,937.52,Debit,UPI,Savings
+TXN1362,09/07/2025,TXN-Hospital,4356.22,Debit,Credit Card,Current
+TXN0562,2025-11-03,refund,5875.05,Credit,Debit Card,Savings
+TXN0746,2025-03-29,TXN-BMTC,626.39,Debit,Net Banking,Savings
+TXN0222,06-09-2025,Swiggy transaction,1141.15,Debit,Net Banking,Savings
+TXN0114,02/06/2025,Payment to Course Fee,7096.3,Debit,Net Banking,Current
+TXN1109,07-03-2025,Payment to Zomato,775.23,Debit,Debit Card,Savings
+TXN0592,2025-12-31,Payment to Beauty Store,2042.76,Debit,Debit Card,Savings
+TXN0175,2025-11-07,POS-Apollo Pharmacy,916.28,Debit,UPI,Current
+TXN0606,20/06/2025,Spotify,575.82,Debit,UPI,Savings
+TXN0495,04/03/2025,Payment to Medical Store,5981.56,Debit,Credit Card,Savings
+TXN1189,08/06/2025,POS-Myntra,2154.55,Debit,Credit Card,Current
+TXN0019,05/15/2025,POS-Movie Tickets,338.73,Debit,UPI,Savings
+TXN0998,2025-11-30,Monthly Salary,52628.26,Credit,Credit Card,Savings
+TXN0286,31-03-2025,UPI/Freelance Payment/Payment,23601.97,Credit,Net Banking,Savings
+TXN0882,31/10/2025,udemy,4767.33,Debit,Debit Card,Current
+TXN1269,29-09-2025,TXN-Movie Tickets,248.88,Debit,Net Banking,Savings
+TXN1210,01/02/2025,POS-Udemy,2291.38,Debit,Net Banking,Current
+TXN0032,07/21/2025,UPI/Beauty Store/Payment,2695.0,Debit,Net Banking,Current
+TXN1113,28/07/2025,UPI/Bank Interest/Payment,1156.38,Credit,Net Banking,Savings
+TXN0211,17-06-2025,SALON,2725.52,Debit,Credit Card,Current
+TXN0985,12/06/2025,irctc,735.42,Debit,Net Banking,Savings
+TXN1043,2025-08-20,FREELANCE PAYMENT,27957.91,Credit,Net Banking,Savings
+TXN0889,2025-05-04,house rent,24229.22,Debit,Debit Card,Savings
+TXN0429,11-02-2025,SPOTIFY,649.42,Debit,Credit Card,Savings
+TXN1211,20-01-2025,spotify,862.79,Debit,Debit Card,Current
+TXN0775,26/08/2025,UPI/DMart/Payment,1817.1,Debit,Credit Card,Savings
+TXN1064,2025-11-25,netflix,634.72,Debit,UPI,Current
+TXN0189,11/07/2025,House Rent,17424.02,Debit,Debit Card,Savings
+TXN0383,11/11/2025,bescom,4936.62,Debit,Net Banking,Savings
+TXN1328,28-01-2025,Reliance Fresh,1324.09,Debit,Credit Card,Current
+TXN0501,13-10-2025,UPI/Monthly Salary/Payment,50275.61,Credit,Credit Card,Savings
+TXN1032,27-04-2025,Movie Tickets,783.54,Debit,Net Banking,Current
+TXN0809,2025-12-11,internet bill,4856.24,Debit,Credit Card,Savings
+TXN0917,20/10/2025,Zomato,673.91,Debit,Net Banking,Savings
+TXN0084,2025-02-21,TXN-BMTC,1025.16,Debit,Debit Card,Current
+TXN0683,03/23/2025,SALON,2472.1,Debit,Credit Card,Savings
+TXN0049,11/24/2025,bmtc,1825.33,Debit,Credit Card,Savings
+TXN1138,2025-12-22,UPI/Beauty Store/Payment,1600.08,Debit,UPI,Savings
+TXN0156,04/09/2025,Payment to Course Fee,3532.31,Debit,Net Banking,Savings
+TXN0908,06/21/2025,salon,225.9,Debit,Debit Card,Current
+TXN1411,31-12-2025,TXN-Hospital,5834.95,Debit,UPI,Savings
+TXN0430,10/23/2025,Payment to Swiggy,958.7,Debit,UPI,Savings
+TXN1066,2025-11-20,UPI/Salon/Payment,2346.44,Debit,Credit Card,Savings
+TXN0821,11/10/2025,TXN-Monthly Salary,2681.95,Credit,UPI,Current
+TXN1243,09/05/2025,SWIGGY,893.75,Debit,UPI,Savings
+TXN1496,24-03-2025,hospital,3183.2,Debit,UPI,Current
+TXN0535,2025-12-21,MEDICAL STORE,5695.87,Debit,Credit Card,Current
+TXN0180,2025-02-27,Udemy transaction,904.11,Debit,Net Banking,Current
+TXN0426,01/05/2025,Payment to Salon,783.51,Debit,UPI,Current
+TXN1261,12-06-2025,Payment to Myntra,1677.13,Debit,UPI,Savings
+TXN0755,2025-04-13,Bank Interest transaction,8396.59,Credit,Debit Card,Savings
+TXN1027,2025-08-30,UPI/Monthly Rent/Payment,18698.08,Debit,Credit Card,Savings
+TXN0830,04-02-2025,Apollo Pharmacy,2767.97,Debit,Credit Card,Savings
+TXN0364,31/12/2025,UPI/Hospital/Payment,467.81,Debit,Debit Card,Savings
+TXN1190,11/01/2025,TXN-Internet Bill,2480.48,Debit,Debit Card,Current
+TXN1212,09-03-2025,POS-Course Fee,6126.99,Debit,UPI,Savings
+TXN0347,02-04-2025,TXN-Ola,1423.1,Debit,Debit Card,Current
+TXN1095,05/10/2025,UPI/Apollo Pharmacy/Payment,3299.2,Debit,UPI,Savings
+TXN0644,23-02-2025,Payment to Uber,3877.96,Debit,Credit Card,Current
+TXN0669,20/12/2025,COURSE FEE,4487.1,Debit,Credit Card,Savings
+TXN1086,29/10/2025,Payment to Flipkart,7366.36,Debit,UPI,Current
+TXN0598,2025-05-17,POS-Water Bill,1205.22,Debit,Credit Card,Current
+TXN0577,03/02/2025,Books,5600.7,Debit,Debit Card,Savings
+TXN1323,04/11/2025,Payment to Reliance Fresh,2328.22,Debit,Credit Card,Savings
+TXN0244,11-08-2025,house rent,8949.81,Debit,Debit Card,Current
+TXN0818,2025-05-13,House Rent,12228.14,Debit,Debit Card,Savings
+TXN0627,2025-06-02,POS-Movie Tickets,488.17,Debit,UPI,Current
+TXN0778,10/27/2025,Restaurant transaction,1155.19,Debit,Credit Card,Savings
+TXN0906,03/25/2025,POS-Amazon,4990.39,Debit,Credit Card,Current
+TXN0421,16/11/2025,Refund transaction,34681.15,Credit,Net Banking,Savings
+TXN1436,2025-04-02,UPI/Salon/Payment,1790.65,Debit,Net Banking,Current
+TXN0555,14-05-2025,TXN-Hospital,4419.89,Debit,Credit Card,Savings
+TXN0309,23/01/2025,POS-BMTC,3087.5,Debit,UPI,Current
+TXN1111,03/27/2025,swiggy,1711.29,Debit,Net Banking,Current
+TXN0399,2025-01-26,Payment to Restaurant,631.96,Debit,UPI,Savings
+TXN0371,28-01-2025,UPI/Monthly Rent/Payment,8341.21,Debit,Credit Card,Savings
+TXN0055,05/11/2025,POS-BESCOM,3875.69,Debit,Debit Card,Current
+TXN0800,2025-01-08,flipkart,4231.51,Debit,UPI,Savings
+TXN0760,13-11-2025,Payment to Beauty Store,2148.78,Debit,Debit Card,Current
+TXN0313,01-01-2025,TXN-Water Bill,4784.04,Debit,Debit Card,Savings
+TXN0937,2025-06-16,UPI/Apollo Pharmacy/Payment,4658.47,Debit,Debit Card,Current
+TXN1209,08/31/2025,UPI/Movie Tickets/Payment,1200.79,Debit,Debit Card,Current
+TXN0110,09-09-2025,POS-Water Bill,1122.29,Debit,UPI,Savings
+TXN0814,10/01/2025,course fee,865.92,Debit,UPI,Current
+TXN1440,12/04/2025,UPI/Monthly Rent/Payment,18597.9,Debit,Debit Card,Savings
+TXN0101,22-11-2025,Myntra transaction,7049.38,Debit,Net Banking,Savings
+TXN1233,12/02/2025,UPI/Myntra/Payment,8614.64,Debit,Net Banking,Current
+TXN0681,2025-06-09,Refund transaction,20439.57,Credit,Net Banking,Current
+TXN1453,05/27/2025,Swiggy,1074.51,Debit,Credit Card,Savings
+TXN0267,01-01-2025,POS-Netflix,1053.46,Debit,Debit Card,Savings
+TXN1327,2025-11-07,BigBasket,2659.35,Debit,Credit Card,Current
+TXN0297,08/30/2025,UPI/Flipkart/Payment,5650.4,Debit,Net Banking,Current
+TXN1352,2025-11-03,Freelance Payment,52851.83,Credit,Debit Card,Current
+TXN1238,25-06-2025,Uber,650.81,Debit,Credit Card,Current
+TXN1341,2025-12-06,UPI/Reliance Fresh/Payment,1193.56,Debit,Debit Card,Current
+TXN0966,19/08/2025,irctc,3465.51,Debit,UPI,Current
+TXN0378,21/04/2025,SPOTIFY,1131.55,Debit,Net Banking,Current
+TXN0287,12/11/2025,TXN-Beauty Store,1792.6,Debit,Debit Card,Savings
+TXN1454,2025-04-18,UPI/DMart/Payment,2520.36,Debit,UPI,Current
+TXN0742,2025-04-05,Payment to Books,5858.53,Debit,Credit Card,Current
+TXN0127,2025-10-04,house rent,11039.99,Debit,UPI,Current
+TXN0328,10/13/2025,POS-Movie Tickets,120108.0,Debit,Net Banking,Savings
+TXN0293,15/02/2025,course fee,886.74,Debit,Credit Card,Savings
+TXN1354,11/07/2025,UPI/Beauty Store/Payment,2136.55,Debit,UPI,Current
+TXN1041,2025-02-17,Movie Tickets,456.54,Debit,Credit Card,Current
+TXN1408,25-06-2025,water bill,1324.1,Debit,,Current
+TXN0356,17-04-2025,Refund,55291.91,Credit,Credit Card,Current
+TXN0171,2025-02-22,Bank Interest transaction,16656.8,Credit,Debit Card,Savings
+TXN0414,2025-09-22,POS-Salon,1827.35,Debit,Credit Card,Savings
+TXN1019,2025-01-07,BIGBASKET,2722.42,Debit,UPI,Savings
+TXN1345,19-12-2025,BESCOM,1892.65,Debit,Debit Card,Savings
+TXN0210,25/09/2025,Payment to Water Bill,2114.68,Debit,UPI,Savings
+TXN0611,18-04-2025,TXN-Monthly Rent,11960.31,Debit,Credit Card,Savings
+TXN0528,2025-03-23,DMart transaction,4484.82,Debit,Credit Card,Savings
+TXN0141,09-04-2025,TXN-BMTC,3003.49,Debit,Net Banking,Savings
+TXN1101,21/04/2025,UPI/Reliance Fresh/Payment,972.07,Debit,Debit Card,Current
+TXN1006,25/02/2025,uber,1224.55,Debit,Credit Card,Savings
+TXN0661,07-02-2025,Udemy transaction,2300.1,Debit,Debit Card,Current
+TXN1202,2025-01-02,UPI/Amazon/Payment,6742.62,Debit,Net Banking,Savings
+TXN0933,2025-06-16,TXN-Water Bill,3705.23,Debit,Net Banking,Savings
+TXN1075,28-09-2025,UPI/Salon/Payment,421.34,Debit,Debit Card,Current
+TXN0533,2025-09-13,Monthly Rent,17384.8,Debit,UPI,Savings
+TXN0200,10/04/2025,MONTHLY RENT,8770.17,Debit,UPI,Savings
+TXN0905,10/25/2025,UPI/Water Bill/Payment,4613.44,Debit,UPI,Savings
+TXN1228,26-03-2025,DMart transaction,1699.28,Debit,Net Banking,Current
+TXN1427,10/05/2025,Water Bill transaction,2844.62,Debit,Debit Card,Current
+TXN0529,10/30/2025,Payment to Beauty Store,1911.81,Debit,UPI,Current
+TXN1252,2025-05-13,Monthly Rent,24548.78,Debit,Net Banking,Savings
+TXN0011,2025-11-10,TXN-Ola,2122.79,Debit,Net Banking,Current
+TXN0148,11-08-2025,Course Fee,"₹6,800.44",Debit,Credit Card,Current
+TXN0984,14-01-2025,bank interest,5314.7,Credit,Net Banking,Savings
+TXN0283,2025-09-29,zomato,1791.5,Debit,Net Banking,Savings
+TXN0299,16/10/2025,internet bill,3954.73,Debit,Credit Card,Current
+TXN0630,2025-07-06,DMART,4759.81,Debit,Net Banking,Current
+TXN0292,28/08/2025,POS-BMTC,692.34,Debit,UPI,Current
+TXN1386,23-12-2025,TXN-BMTC,535.86,Debit,Net Banking,Current
+TXN1301,03/30/2025,POS-Salon,2491.15,Debit,UPI,Current
+TXN1350,02/06/2025,swiggy,640.67,Debit,Debit Card,Savings
+TXN0561,2025-11-06,,4454.4,Debit,Debit Card,Savings
+TXN0553,2025-12-28,TXN-Myntra,1658.18,Debit,Debit Card,Savings
+TXN0130,2025-01-22,Freelance Payment transaction,15017.38,Credit,UPI,Savings
+TXN0979,12/01/2025,MONTHLY SALARY,55870.42,Credit,UPI,Savings
+TXN0332,2025-03-22,house rent,24141.85,Debit,Net Banking,Current
+TXN0324,07-03-2025,POS-BMTC,3229.93,Debit,Debit Card,Current
+TXN0692,2025-03-15,UPI/Amazon/Payment,4492.74,Debit,Net Banking,Current
+TXN1416,22/08/2025,Salon,1246.76,Debit,Debit Card,Current
+TXN1151,2025-11-21,Payment to DMart,1085.49,Debit,Credit Card,Savings
+TXN0136,13/11/2025,spotify,798.87,Debit,Net Banking,Current
+TXN0679,02/14/2025,TXN-House Rent,22821.34,Debit,Credit Card,Savings
+TXN1413,16/03/2025,TXN-Internet Bill,938.21,Debit,UPI,Current
+TXN0737,27-04-2025,Course Fee,4845.03,Debit,Debit Card,Current
+TXN0436,05/11/2025,POS-Netflix,1369.06,Debit,Net Banking,Current
+TXN0670,25/08/2025,monthly salary,44167.64,Credit,Net Banking,Current
+TXN0866,03/23/2025,house rent,22924.15,Debit,Credit Card,Savings
+TXN0711,12-10-2025,monthly rent,19792.6,Debit,Debit Card,Savings
+TXN0799,13/08/2025,UPI/Restaurant/Payment,349.98,Debit,Net Banking,Current
+TXN0159,09-11-2025,Payment to Monthly Salary,37859.72,Credit,UPI,Current
+TXN1028,2025-06-30,UPI/Salon/Payment,2424.46,Debit,UPI,Current
+TXN1308,2025-07-02,Payment to Medical Store,3234.77,Debit,Net Banking,Savings
+TXN0584,26-11-2025,Medical Store,4174.31,Debit,UPI,Current
+TXN0353,03/14/2025,Movie Tickets,229.21,Debit,Net Banking,Current
+TXN1081,02/05/2025,MOVIE TICKETS,1242.33,Debit,Credit Card,Savings
+TXN1311,09/24/2025,UPI/Beauty Store/Payment,2986.77,Debit,Debit Card,Current
+TXN0545,01/04/2025,UPI/Zomato/Payment,351.32,Debit,Debit Card,Current
+TXN0571,05/28/2025,TXN-Reliance Fresh,977.67,Debit,Credit Card,Current
+TXN0600,08/03/2025,POS-Medical Store,4792.52,Debit,Net Banking,Savings
+TXN1340,18/10/2025,TXN-House Rent,15606.96,Debit,UPI,Current
+TXN0196,2025-12-07,Payment to Myntra,4892.68,Debit,Net Banking,Current
+TXN1349,08/21/2025,Payment to BMTC,1618.21,Debit,Debit Card,Current
+TXN0721,2025-06-12,UPI/Swiggy/Payment,159.15,Debit,Net Banking,Savings
+TXN0439,06/28/2025,BMTC,1372.88,Debit,Debit Card,Current
+TXN0411,13-01-2025,POS-Zomato,1400.69,Debit,Debit Card,Current
+TXN0097,21-11-2025,UPI/BigBasket/Payment,3235.07,Debit,,Savings
+TXN1407,2025-10-21,Refund transaction,50904.8,Credit,UPI,Savings
+TXN0157,02/11/2025,UPI/BMTC/Payment,3474.94,Debit,UPI,Current
+TXN0420,04-02-2025,Monthly Rent transaction,23749.64,Debit,UPI,Current
+TXN0650,09/06/2025,TXN-Medical Store,2833.95,Debit,Debit Card,Savings
+TXN0478,2025-05-29,IRCTC transaction,1548.26,Debit,UPI,Savings
+TXN0618,2025-11-14,MONTHLY RENT,16157.89,Debit,UPI,Current
+TXN0950,21/06/2025,House Rent,19251.27,Debit,UPI,Savings
+TXN0951,2025-07-28,Movie Tickets transaction,1493.67,Debit,Debit Card,Savings
+TXN0448,19/12/2025,Course Fee,1092.45,Debit,Net Banking,Savings
+TXN0179,11/15/2025,TXN-BigBasket,2280.9,Debit,UPI,Savings
+TXN0391,31-01-2025,UPI/Hospital/Payment,2521.34,Debit,Debit Card,Current
+TXN1305,21/09/2025,TXN-House Rent,22913.45,Debit,UPI,Savings
+TXN0652,30/03/2025,POS-Salon,1819.53,Debit,Net Banking,Current
+TXN1256,01-08-2025,TXN-Books,2258.28,Debit,Credit Card,Current
+TXN0614,04/09/2025,POS-BigBasket,1090.27,Debit,UPI,Savings
+TXN0583,01/11/2025,UPI/House Rent/Payment,10325.92,Debit,Debit Card,Savings
+TXN0701,02/11/2025,course fee,7924.14,Debit,Credit Card,Current
+TXN0880,2025-04-27,flipkart,8193.53,Debit,Net Banking,Current
+TXN0827,2025-11-30,Payment to Monthly Rent,8970.48,Debit,Credit Card,Current
+TXN0756,25/12/2025,Hospital,1285.07,Debit,Credit Card,Current
+TXN0715,24-08-2025,UPI/Apollo Pharmacy/Payment,284.68,Debit,UPI,Savings
+TXN0295,16-07-2025,DMart,3144.39,Debit,Credit Card,Savings
+TXN0552,2025-03-17,Netflix,388.99,Debit,Credit Card,Savings
+TXN1374,2025-04-15,POS-Medical Store,3914.06,Debit,Credit Card,Savings
+TXN0089,2025-02-23,Monthly Salary transaction,2466.52,Credit,Net Banking,Savings
+TXN1143,08-09-2025,POS-IRCTC,3078.02,Debit,Net Banking,Savings
+TXN0945,09-06-2025,Monthly Salary transaction,32630.71,Credit,Debit Card,Current
+TXN0585,30/10/2025,Freelance Payment,5658.96,Credit,Debit Card,Current
+TXN0671,08/04/2025,Payment to Ola,3199.83,Debit,Credit Card,Current
+TXN1403,11/17/2025,UPI/Bank Interest/Payment,21079.71,Credit,Debit Card,Savings
+TXN0708,08/14/2025,myntra,9972.11,Debit,Net Banking,Current
+TXN0959,05/16/2025,TXN-BigBasket,4018.16,Debit,Net Banking,Current
+TXN0291,2025-07-31,dmart,3093.35,Debit,Credit Card,Savings
+TXN1434,2025-01-21,Payment to Refund,58001.83,Credit,Net Banking,Current
+TXN0706,03/20/2025,BMTC transaction,3284.2,Debit,Net Banking,Current
+TXN0349,01/01/2025,TXN-Salon,1649.83,Debit,Credit Card,Savings
+TXN0576,17/01/2025,POS-House Rent,"₹15,017.49",Debit,Net Banking,Savings
+TXN1428,06/14/2025,Books transaction,3979.66,Debit,Debit Card,Current
+TXN0702,2025-06-24,beauty store,2909.75,Debit,Net Banking,Savings
+TXN0842,2025-12-02,Payment to House Rent,23976.94,Debit,UPI,Current
+TXN0608,08-02-2025,Payment to Ola,1295.4,Debit,Credit Card,Savings
+TXN0459,2025-12-26,TXN-Restaurant,1208.44,Debit,Credit Card,Savings
+TXN0376,2025-03-08,Freelance Payment transaction,39104.96,Credit,Debit Card,Current
+TXN0334,11/26/2025,UPI/Monthly Salary/Payment,46250.61,Credit,UPI,Savings
+TXN1117,11/03/2025,Ola,3512.77,Debit,UPI,Savings
+TXN1339,21/12/2025,Payment to Movie Tickets,374.54,Debit,Credit Card,Current
+TXN0723,01/10/2025,House Rent transaction,22694.09,Debit,Net Banking,Current
+TXN1405,2025-07-21,restaurant,1327.06,Debit,Debit Card,Savings
+TXN1263,2025-12-04,Payment to Ola,3007.86,Debit,Credit Card,Current
+TXN0329,11/04/2025,POS-Course Fee,4515.34,Debit,Debit Card,Savings
+TXN0319,11/02/2025,UBER,3416.12,Debit,Debit Card,Savings
+TXN1166,01/07/2025,Payment to Books,2034.22,Debit,Net Banking,Savings
+TXN0968,2025-08-14,irctc,,Debit,Debit Card,Current
+TXN0013,02/28/2025,POS-Water Bill,2179.35,Debit,UPI,Savings
+TXN0172,18/04/2025,POS-Course Fee,5096.26,Debit,Debit Card,Current
+TXN0261,21/07/2025,Payment to Reliance Fresh,4550.5,Debit,Debit Card,Current
+TXN0862,06/08/2025,POS-Reliance Fresh,3744.56,Debit,Debit Card,Savings
+TXN0875,18-10-2025,TXN-Movie Tickets,418.18,Debit,Credit Card,Current
+TXN0810,2025-03-07,POS-Movie Tickets,1301.18,Debit,Net Banking,Savings
+TXN0139,21/06/2025,Medical Store,5648.71,Debit,Net Banking,Savings
+TXN0550,02/10/2025,UPI/BESCOM/Payment,1588.06,Debit,Net Banking,Current
+TXN0622,25-12-2025,TXN-Swiggy,1092.79,Debit,Debit Card,Savings
+TXN0860,2025-03-30,Payment to BigBasket,4379.62,Debit,Credit Card,Current
+TXN1119,04/21/2025,POS-BESCOM,2408.47,Debit,UPI,Savings
+TXN0559,09/07/2025,Internet Bill transaction,2738.91,Debit,Debit Card,Savings
+TXN0140,2025-02-15,BESCOM transaction,4599.86,Debit,UPI,Current
+TXN1325,2025-02-07,REFUND,35705.98,Credit,Net Banking,Savings
+TXN0887,21/01/2025,monthly rent,11328.23,Debit,Debit Card,Savings
+TXN0225,04/09/2025,HOUSE RENT,15014.5,Debit,Debit Card,Current
+TXN1030,07/07/2025,UPI/Medical Store/Payment,3911.93,Debit,Debit Card,Current
+TXN0410,2025-05-18,Swiggy transaction,1980.92,Debit,Credit Card,Current
+TXN0326,09/09/2025,FLIPKART,9810.49,Debit,Net Banking,Current
+TXN0300,2025-05-26,water bill,4940.2,Debit,Credit Card,Savings
+TXN0900,11-12-2025,UBER,2113.8,Debit,UPI,Current
+TXN1229,16-02-2025,Beauty Store,667.94,Debit,Net Banking,Current
+TXN0705,2025-02-02,NETFLIX,553.05,Debit,Credit Card,Current
+TXN1406,05/06/2025,Payment to Zomato,1232.38,Debit,Debit Card,Savings
+TXN1183,2025-05-28,Payment to IRCTC,555.55,Debit,UPI,Savings
+TXN0918,06/01/2025,POS-Movie Tickets,114925.0,Debit,Credit Card,Savings
+TXN0574,20/07/2025,Water Bill transaction,3923.29,Debit,UPI,Savings
+TXN0504,2025-07-13,UPI/Swiggy/Payment,1115.47,Debit,Net Banking,Current
+TXN1329,2025-03-17,UPI/Beauty Store/Payment,1514.23,Debit,UPI,Current
+TXN0004,2025-05-02,Beauty Store,552.38,Debit,Debit Card,Current
+TXN1176,03/11/2025,TXN-Movie Tickets,191.51,Debit,UPI,Savings
+TXN0468,24/11/2025,TXN-Books,5315.53,Debit,UPI,Savings
+TXN0322,2025-04-22,Movie Tickets transaction,772.06,Debit,Credit Card,Savings
+TXN0006,2025-04-10,POS-Water Bill,971.47,Debit,UPI,Current
+TXN0989,08-10-2025,Water Bill,2552.97,Debit,Net Banking,Current
+TXN0548,11/22/2025,RESTAURANT,1837.17,Debit,Credit Card,Current
+TXN1230,26/08/2025,UPI/Beauty Store/Payment,1645.78,Debit,UPI,Savings
+TXN0040,10-02-2025,TXN-Bank Interest,18128.27,Credit,Credit Card,Current
+TXN0543,08-10-2025,DMart transaction,1437.86,Debit,Net Banking,Current
+TXN0243,30/06/2025,Books,4107.04,Debit,Credit Card,Savings
+TXN0137,04/01/2025,Payment to Refund,1946.8,Credit,Net Banking,Current
+TXN1200,2025-07-17,Payment to Refund,50891.66,Credit,Debit Card,Savings
+TXN0612,2025-11-07,,2825.46,Debit,Debit Card,Savings
+TXN0786,2025-08-01,Salon,2208.79,Debit,Credit Card,Savings
+TXN1475,25-10-2025,POS-Monthly Salary,38136.37,Credit,UPI,Savings
+TXN1080,06/23/2025,Payment to Monthly Salary,1256.54,Credit,Net Banking,Current
+TXN1381,2025-06-15,Monthly Rent transaction,22093.3,Debit,Net Banking,Savings
+TXN0582,02/10/2025,MYNTRA,3351.59,Debit,Credit Card,Savings
+TXN1490,01/23/2025,Netflix,782.68,Debit,UPI,Current
+TXN1085,05/29/2025,house rent,24632.75,Debit,Credit Card,Current
+TXN1404,28/05/2025,Payment to DMart,1830.89,Debit,Debit Card,Savings
+TXN0377,26-05-2025,Payment to Hospital,612.83,Debit,Credit Card,Current
+TXN0315,2025-10-15,TXN-Books,661.1,Debit,Credit Card,Current
+TXN0443,06/06/2025,refund,9524.66,Credit,Debit Card,Current
+TXN0320,23/02/2025,Apollo Pharmacy transaction,5811.05,Debit,Debit Card,Current
+TXN0819,06/20/2025,Swiggy transaction,1902.31,Debit,Net Banking,Current
+TXN0807,25/03/2025,TXN-Swiggy,1226.61,Debit,Debit Card,Current
+TXN1259,04/10/2025,House Rent,9920.03,Debit,Credit Card,Savings
+TXN0425,2025-10-18,UPI/Books/Payment,1564.85,Debit,Net Banking,Current
+TXN0554,27-01-2025,MONTHLY RENT,23300.32,Debit,Net Banking,Savings
+TXN0595,10/09/2025,POS-Bank Interest,34292.74,Credit,Debit Card,Savings
+TXN0909,12/28/2025,Spotify,257.23,Debit,Debit Card,Current
+TXN0662,25-06-2025,BigBasket transaction,2580.2,Debit,Net Banking,Current
+TXN0783,04/03/2025,hospital,2568.56,Debit,Credit Card,Savings
+TXN1231,2025-02-11,INTERNET BILL,2403.73,Debit,Credit Card,Current
+TXN0635,14-08-2025,Apollo Pharmacy,1085.5,Debit,UPI,Savings
+TXN0228,25/09/2025,POS-Spotify,700.59,Debit,Credit Card,Savings
+TXN1387,18-02-2025,TXN-Zomato,510.5,Debit,Credit Card,Current
+TXN0953,30/05/2025,Course Fee transaction,4629.69,Debit,Credit Card,Savings
+TXN0995,22-06-2025,WATER BILL,2882.79,Debit,Net Banking,Savings
+TXN1198,18/06/2025,Payment to Salon,2395.93,Debit,Debit Card,Savings
+TXN0067,2025-10-11,Payment to Beauty Store,2796.12,Debit,Credit Card,Current
+TXN0394,08/08/2025,Payment to Medical Store,5512.63,Debit,UPI,Savings
+TXN0580,17/08/2025,COURSE FEE,318.01,Debit,UPI,Savings
+TXN1005,2025-09-24,HOSPITAL,4550.1,Debit,Debit Card,Current
+TXN0212,02/13/2025,TXN-Movie Tickets,483.55,Debit,Net Banking,Current
+TXN1291,24/03/2025,UPI/Swiggy/Payment,1948.28,Debit,Debit Card,Savings
+TXN1492,24-12-2025,spotify,528.59,Debit,Net Banking,Savings
+TXN0537,22-03-2025,Payment to Books,6987.2,Debit,Debit Card,Savings
+TXN0728,23/06/2025,Payment to Water Bill,2792.67,Debit,UPI,Savings
+TXN0673,28/02/2025,Salon,2615.15,Debit,Credit Card,Current
+TXN0086,04/23/2025,swiggy,381.37,Debit,Debit Card,Current
+TXN1365,2025-08-03,Zomato,177.06,Debit,Debit Card,Current
+TXN0273,22-06-2025,POS-Zomato,182.0,Debit,Credit Card,Current
+TXN0931,2025-03-26,TXN-Netflix,1046.18,Debit,Credit Card,Current
+TXN0713,25/03/2025,UPI/Restaurant/Payment,1343.57,Debit,Net Banking,Current
+TXN1366,06/12/2025,POS-Water Bill,3526.97,Debit,Credit Card,Savings
+TXN0631,02/03/2025,Netflix transaction,462.58,Debit,Credit Card,Savings
+TXN1042,10/01/2025,BOOKS,7463.46,Debit,Debit Card,Savings
+TXN1415,29-12-2025,POS-Salon,1225.16,Debit,Debit Card,Current
+TXN0260,07/01/2025,Movie Tickets,1087.12,Debit,Debit Card,Savings
+TXN0274,29/05/2025,TXN-Apollo Pharmacy,356.06,Debit,Credit Card,Current
+TXN1309,,TXN-DMart,4013.98,Debit,Credit Card,Savings
+TXN0363,03/19/2025,TXN-Salon,1441.35,Debit,UPI,Savings
+TXN0623,2025-03-06,RESTAURANT,553.68,Debit,Credit Card,Savings
+TXN0003,07/08/2025,Ola,2407.56,Debit,Debit Card,Current
+TXN0007,05/11/2025,POS-Apollo Pharmacy,221.45,Debit,Credit Card,Savings
+TXN0312,2025-03-19,Medical Store,1309.77,Debit,UPI,Savings
+TXN1235,29/12/2025,Payment to Hospital,5902.78,Debit,Net Banking,Savings
+TXN0666,28/10/2025,POS-Hospital,2935.46,Debit,Debit Card,Savings
+TXN1478,2025-02-04,TXN-Amazon,2343.84,Debit,Net Banking,Savings
+TXN1493,13/03/2025,TXN-Hospital,754.89,Debit,Credit Card,Savings
+TXN0216,31-03-2025,POS-Freelance Payment,19479.05,Credit,Credit Card,Current
+TXN0695,05-10-2025,Apollo Pharmacy,5629.65,Debit,Credit Card,Savings
+TXN0028,01/02/2025,COURSE FEE,3573.7,Debit,Debit Card,Savings
+TXN1092,15-09-2025,RELIANCE FRESH,832.3,Debit,Debit Card,Savings
+TXN1430,05/11/2025,Monthly Rent transaction,22172.05,Debit,Net Banking,Current
+TXN1234,16-09-2025,Payment to Udemy,7208.33,Debit,Net Banking,Savings
+TXN0639,08/31/2025,Payment to Spotify,817.76,Debit,UPI,Current
+TXN0766,2025-11-14,Salon transaction,1875.55,Debit,UPI,Savings
+TXN1467,2025-08-13,UPI/Refund/Payment,53638.87,Credit,Debit Card,Savings
+TXN0625,06/07/2025,Payment to BigBasket,4293.54,Debit,Credit Card,Current
+TXN1290,2025-04-12,BESCOM transaction,1616.18,Debit,Credit Card,Current
+TXN0257,05/08/2025,POS-Swiggy,1224.59,Debit,Debit Card,Savings
+TXN0026,25-07-2025,movie tickets,647.48,Debit,Credit Card,Current
+TXN0337,07/24/2025,POS-Zomato,497.35,Debit,Net Banking,Current
+TXN0573,31/12/2025,freelance payment,9702.99,Credit,Credit Card,Current
+TXN0048,2025-01-28,Monthly Salary,51854.65,Credit,Net Banking,Savings
+TXN0107,26-12-2025,Payment to Beauty Store,498.81,Debit,Debit Card,Savings
+TXN0350,2025-01-12,Monthly Salary,12776.86,Credit,Debit Card,Savings
+TXN0056,06/08/2025,Medical Store,1492.31,Debit,UPI,Savings
+TXN1246,04/12/2025,UPI/House Rent/Payment,24656.3,Debit,Net Banking,Current
+TXN0214,10/09/2025,POS-Beauty Store,373.88,Debit,UPI,Savings
+TXN0121,15/08/2025,POS-House Rent,14328.81,Debit,Net Banking,Savings
+TXN1134,11/01/2025,Payment to Salon,1945.82,Debit,Net Banking,Current
+TXN0747,17-03-2025,Amazon transaction,9870.63,Debit,Debit Card,Savings
+TXN0073,12/14/2025,POS-BigBasket,1910.23,Debit,Debit Card,Current
+TXN0793,2025-08-16,Monthly Rent,22848.2,Debit,Debit Card,Savings
+TXN0845,06/06/2025,UPI/Spotify/Payment,721.25,Debit,Debit Card,Savings
+TXN0046,16-10-2025,POS-Beauty Store,1857.28,Debit,Debit Card,Current
+TXN1279,2025-02-08,Payment to Netflix,1230.35,Debit,UPI,Current
+TXN0524,07/01/2025,TXN-Water Bill,3276.23,Debit,Credit Card,Current
+TXN0883,27-10-2025,netflix,767.37,Debit,Net Banking,Savings
+TXN0944,05-01-2025,POS-Water Bill,628.68,Debit,Net Banking,Current
+TXN1248,2025-10-10,Payment to Zomato,1405.04,Debit,Net Banking,Current
+TXN0808,22/11/2025,TXN-Bank Interest,39301.33,Credit,Debit Card,Savings
+TXN0534,08/14/2025,Payment to House Rent,22638.16,Debit,UPI,Current
+TXN1318,04-08-2025,TXN-Course Fee,7659.85,Debit,Credit Card,Savings
+TXN0604,18/04/2025,amazon,1469.5,Debit,Debit Card,Current
+TXN0466,22-12-2025,UPI/Myntra/Payment,9211.88,Debit,Net Banking,Savings
+TXN0899,18/03/2025,POS-Restaurant,885.74,Debit,Credit Card,Current
+TXN1293,06/22/2025,COURSE FEE,7713.64,Debit,Net Banking,Savings
+TXN1108,29/10/2025,Netflix transaction,962.38,Debit,Credit Card,Current
+TXN0963,26/12/2025,POS-Udemy,6218.22,Debit,Credit Card,Savings
+TXN0061,08/19/2025,UPI/Water Bill/Payment,2534.24,Debit,Credit Card,Savings
+TXN0901,09/20/2025,Beauty Store transaction,2075.24,Debit,Credit Card,Current
+TXN0093,17-07-2025,Monthly Salary transaction,14902.29,Credit,UPI,Savings
+TXN0667,15-12-2025,Payment to Amazon,9093.18,Debit,Net Banking,Savings
+TXN0788,04/01/2025,UPI/Hospital/Payment,4438.57,Debit,Credit Card,Savings
+TXN0195,23-07-2025,NETFLIX,124.03,Debit,Credit Card,Savings
+TXN0281,16-09-2025,Monthly Rent transaction,23319.69,Debit,UPI,Current
+TXN0696,2025-12-18,Payment to Hospital,"₹4,648.04",Debit,Debit Card,Current
+TXN0360,29/06/2025,Flipkart transaction,2330.69,Debit,Net Banking,Savings
+TXN0520,04/06/2025,Payment to Apollo Pharmacy,5933.5,Debit,Debit Card,Savings
+TXN1050,29/11/2025,TXN-Udemy,592.77,Debit,Credit Card,Current
+TXN0781,28-02-2025,TXN-House Rent,19055.54,Debit,Net Banking,Current
+TXN0183,05/09/2025,Payment to Netflix,342.61,Debit,UPI,Current
+TXN1037,11-02-2025,Payment to Apollo Pharmacy,4731.6,Debit,Net Banking,Savings
+TXN0111,22/04/2025,UPI/Hospital/Payment,3375.68,Debit,Net Banking,Current
+TXN0043,2025-05-09,movie tickets,378.2,Debit,UPI,Savings
+TXN1395,07/14/2025,BIGBASKET,4316.3,Debit,Debit Card,Current
+TXN0205,02/12/2025,Payment to Internet Bill,3319.37,Debit,UPI,Current
+TXN0835,2025-08-04,SALON,2089.31,Debit,Credit Card,Current
+TXN0053,02/08/2025,POS-BESCOM,4469.9,Debit,Net Banking,Current
+TXN0546,01/29/2025,BigBasket,1024.06,Debit,Credit Card,Current
+TXN1008,29-05-2025,salon,452.02,Debit,UPI,Current
+TXN0910,2025-05-21,Payment to Movie Tickets,942.26,Debit,Net Banking,Current
+TXN1378,08/02/2025,Udemy,7027.48,Debit,Net Banking,Savings
+TXN0765,2025-12-14,Payment to Books,6473.31,Debit,Net Banking,Current
+TXN0184,01/01/2025,BESCOM transaction,2379.06,Debit,Credit Card,Savings
+TXN0138,2025-02-18,Payment to Swiggy,182.85,Debit,Net Banking,Current
+TXN0987,25-07-2025,POS-Swiggy,1953.66,Debit,Net Banking,Savings
+TXN0081,11-11-2025,Course Fee,2788.66,Debit,Debit Card,Savings
+TXN1226,25/09/2025,TXN-Monthly Rent,16896.6,Debit,Net Banking,Savings
+TXN0106,05/08/2025,TXN-Myntra,5322.19,Debit,Net Banking,Current
+TXN0542,09/02/2025,OLA,2810.44,Debit,Credit Card,Current
+TXN0980,2025-02-11,SALON,1665.22,Debit,Debit Card,Current
+TXN0481,2025-10-18,Monthly Salary,24191.04,Credit,UPI,Savings
+TXN0166,05/05/2025,POS-Beauty Store,2532.91,Debit,Credit Card,Savings
+TXN0249,10-09-2025,Monthly Rent,22254.17,Debit,Net Banking,Current
+TXN0308,12/24/2025,Hospital,5487.68,Debit,Net Banking,Savings
+TXN0447,05-01-2025,TXN-Monthly Rent,22905.02,Debit,UPI,Savings
+TXN0758,16-04-2025,UPI/Reliance Fresh/Payment,1003.92,Debit,Net Banking,Savings
+TXN0335,12/06/2025,House Rent transaction,15805.31,Debit,Net Banking,Savings
+TXN0098,07/17/2025,Ola,1625.36,Debit,Debit Card,Savings
+TXN0940,14/03/2025,SPOTIFY,552.72,Debit,Net Banking,Savings
+TXN0738,03/13/2025,UPI/BMTC/Payment,1275.93,Debit,UPI,Savings
+TXN1118,04/11/2025,Movie Tickets,274.6,Debit,Debit Card,Current
+TXN1097,01/03/2025,MONTHLY SALARY,18204.13,Credit,Credit Card,Savings
+TXN0103,12/12/2025,Payment to Medical Store,3121.35,Debit,UPI,Current
+TXN0435,25-05-2025,RESTAURANT,1809.19,Debit,Debit Card,Current
+TXN0075,2025-10-10,course fee,3588.73,Debit,UPI,Current
+TXN1356,07-05-2025,Payment to Netflix,484.62,Debit,Credit Card,Current
+TXN1146,07/17/2025,POS-Hospital,3853.45,Debit,Debit Card,Current
+TXN1375,11/03/2025,dmart,3049.57,Debit,Credit Card,Current
+TXN0303,12/08/2025,Payment to Freelance Payment,49835.27,Credit,Credit Card,Savings
+TXN1278,29-10-2025,movie tickets,1162.95,Debit,Debit Card,Current
+TXN1237,2025-01-08,MONTHLY RENT,23197.83,Debit,Net Banking,Current
+TXN0763,02/10/2025,Course Fee transaction,5759.77,Debit,Debit Card,Savings
+TXN0734,06-12-2025,salon,1347.89,Debit,Net Banking,Savings
+TXN0389,2025-06-01,HOUSE RENT,23245.01,Debit,Debit Card,Savings
+TXN0236,2025-09-22,Books transaction,2758.72,Debit,Credit Card,Current
+TXN1260,06/08/2025,Myntra transaction,1276.18,Debit,UPI,Savings
+TXN0268,12/14/2025,POS-BigBasket,4818.43,Debit,Net Banking,Current
+TXN0306,11/07/2025,POS-DMart,4350.67,Debit,,Current
+TXN0803,20/10/2025,MYNTRA,8587.54,Debit,Net Banking,Savings
+TXN0118,02/23/2025,POS-BESCOM,3965.42,Debit,UPI,Savings
+TXN1300,2025-06-10,POS-Freelance Payment,28391.69,Credit,UPI,Savings
+TXN0674,18-06-2025,Monthly Salary transaction,20373.53,Credit,Credit Card,Current
+TXN0250,06/23/2025,RESTAURANT,1431.84,Debit,Credit Card,Savings
+TXN1104,01/03/2025,UPI/Hospital/Payment,5951.68,Debit,Debit Card,Current
+TXN1089,27/03/2025,BOOKS,6099.54,Debit,Net Banking,Current
+TXN0072,08-05-2025,medical store,4863.9,Debit,Credit Card,Current
+TXN0095,03/07/2025,Payment to IRCTC,988.67,Debit,Credit Card,Current
+TXN0862,06/08/2025,POS-Reliance Fresh,3744.56,Debit,Debit Card,Savings
+TXN0034,28-09-2025,RELIANCE FRESH,624.76,Debit,UPI,Current
+TXN1112,2025-11-10,restaurant,167.09,Debit,UPI,Current
+TXN0449,2025-06-08,UPI/Monthly Salary/Payment,23039.88,Credit,Credit Card,Savings
+TXN0446,03/27/2025,BMTC,2870.55,Debit,Credit Card,Savings
+TXN0772,12/01/2025,BEAUTY STORE,816.6,Debit,UPI,Savings
+TXN0717,12/23/2025,Monthly Rent,18854.94,Debit,Credit Card,Savings
+TXN0902,15-03-2025,beauty store,2419.37,Debit,Net Banking,Current
+TXN1156,03-12-2025,UPI/Swiggy/Payment,1866.27,Debit,Credit Card,Current
+TXN0916,02/18/2025,AMAZON,2597.64,Debit,Credit Card,Savings
+TXN1044,22/07/2025,,2007.04,Debit,Credit Card,Current
+TXN0078,17/05/2025,TXN-Monthly Salary,29347.38,Credit,Net Banking,Savings
+TXN0085,10/22/2025,POS-Amazon,5123.31,Debit,Credit Card,Current
+TXN1059,,Books,4532.04,Debit,Credit Card,Current
+TXN0083,29/06/2025,course fee,3099.95,Debit,Net Banking,Current
+TXN0458,01/11/2025,TXN-Water Bill,4807.65,Debit,Credit Card,Savings
+TXN0934,2025-10-07,TXN-Zomato,343.95,Debit,Net Banking,Savings
+TXN0677,04/06/2025,MONTHLY SALARY,45286.64,Credit,Debit Card,Savings
+TXN1000,2025-06-09,UPI/Freelance Payment/Payment,13354.27,Credit,UPI,Savings
+TXN1409,23/07/2025,UPI/BigBasket/Payment,2886.5,Debit,Net Banking,Savings
+TXN0437,08-02-2025,BEAUTY STORE,439.0,Debit,Credit Card,Current
+TXN0771,07/07/2025,movie tickets,1124.23,Debit,Debit Card,Current
+TXN0645,2025-06-26,INTERNET BILL,2735.82,Debit,UPI,Savings
+TXN0837,02/11/2025,Payment to BigBasket,4870.87,Debit,Net Banking,Current
+TXN1174,2025-12-02,POS-Beauty Store,1176.5,Debit,Debit Card,Savings
+TXN1207,21-10-2025,BEAUTY STORE,"₹2,438.57",Debit,Net Banking,Current
+TXN0405,2025-11-16,Payment to Refund,5693.77,Credit,Credit Card,Savings
+TXN1319,08/01/2025,POS-Uber,2093.91,Debit,Net Banking,Current
+TXN0949,22-11-2025,Payment to IRCTC,256.74,Debit,Net Banking,Savings
+TXN1007,2025-03-24,monthly rent,10901.3,Debit,Credit Card,Savings
+TXN0105,2025-07-18,movie tickets,344.11,Debit,Net Banking,Savings
+TXN0610,2025-07-29,TXN-Flipkart,5345.63,Debit,Credit Card,Current
+TXN0846,05-01-2025,HOSPITAL,5783.75,Debit,UPI,Current
+TXN0689,2025-12-20,BESCOM transaction,3279.83,Debit,Debit Card,Savings
+TXN0964,17-11-2025,Flipkart,8467.72,Debit,UPI,Savings
+TXN0947,08/03/2025,DMart transaction,2758.2,Debit,Net Banking,Current
+TXN0063,2025-08-19,POS-Spotify,674.54,Debit,Debit Card,Savings
+TXN0282,12/01/2025,POS-Netflix,1442.18,Debit,Net Banking,Savings
+TXN0779,30/07/2025,flipkart,,Debit,Debit Card,Savings
+TXN1445,13/06/2025,POS-Medical Store,5450.96,Debit,UPI,Savings
+TXN0239,24/05/2025,Payment to Medical Store,2745.83,Debit,Debit Card,Savings
+TXN0224,11-07-2025,RESTAURANT,1194.26,Debit,Debit Card,Current
+TXN0146,2025-06-10,TXN-Netflix,543.69,Debit,Debit Card,Current
+TXN1443,07/12/2025,Books transaction,1439.48,Debit,Credit Card,Current
+TXN0374,05/25/2025,TXN-Salon,1094.49,Debit,Debit Card,Current
+TXN1382,2025-12-16,Freelance Payment transaction,8957.16,Credit,Net Banking,Savings
+TXN0119,2025-04-26,POS-Reliance Fresh,603.87,Debit,Debit Card,Current
+TXN1139,06/22/2025,TXN-Amazon,1730.29,Debit,Net Banking,Savings
+TXN0251,2025-06-19,flipkart,4147.52,Debit,Net Banking,Savings
+TXN1383,2025-03-22,UPI/Ola/Payment,2794.79,Debit,Credit Card,Current
+TXN1222,08/15/2025,swiggy,300.4,Debit,UPI,Savings
+TXN0907,2025-09-20,Payment to Restaurant,1649.92,Debit,Credit Card,Current
+TXN0010,04/10/2025,POS-BESCOM,3202.16,Debit,UPI,Savings
+TXN0450,31/12/2025,TXN-BESCOM,899.2,Debit,UPI,Savings
+TXN1456,2025-07-02,UPI/Water Bill/Payment,2064.05,Debit,Credit Card,Current
+TXN0709,04/09/2025,POS-Restaurant,957.64,Debit,Net Banking,Savings
+TXN0256,2025-05-25,movie tickets,1426.15,Debit,Net Banking,Current
+TXN0594,2025-07-18,Payment to Salon,2998.13,Debit,Debit Card,Current
+TXN0390,04-09-2025,Payment to Course Fee,697.59,Debit,Credit Card,Current
+TXN1343,02/18/2025,BigBasket,236.79,Debit,UPI,Current
+TXN1214,20-08-2025,Payment to Beauty Store,2645.71,Debit,Credit Card,Savings
+TXN0558,22/06/2025,Myntra,8429.64,Debit,Debit Card,Savings
+TXN1303,30-11-2025,POS-Internet Bill,3793.01,Debit,Net Banking,Current
+TXN1157,20-02-2025,TXN-Salon,2827.97,Debit,Credit Card,Savings
+TXN0461,12-12-2025,flipkart,9488.65,Debit,Net Banking,Current
+TXN0724,2025-07-27,UPI/Course Fee/Payment,4482.89,Debit,Net Banking,Current
+TXN1369,2025-05-27,UPI/Ola/Payment,2405.47,Debit,Net Banking,Savings
+TXN0145,26-04-2025,POS-Monthly Rent,13005.63,Debit,Credit Card,Current
+TXN0502,2025-01-19,Monthly Salary transaction,4409.66,Credit,Credit Card,Savings
+TXN1357,01-01-2025,POS-Spotify,645.82,Debit,Net Banking,Savings
+TXN0740,10/04/2025,Payment to Flipkart,1002.73,Debit,Net Banking,Current
+TXN1400,2025-06-16,UPI/BESCOM/Payment,2704.9,Debit,UPI,Savings
+TXN0732,10-08-2025,medical store,792.12,Debit,UPI,Savings
+TXN0540,07/28/2025,zomato,1021.08,Debit,Credit Card,Savings
+TXN0178,2025-05-27,POS-Movie Tickets,1213.26,Debit,Net Banking,Savings
+TXN1462,06/24/2025,TXN-Bank Interest,,Credit,Debit Card,Current
+TXN0698,01/17/2025,POS-House Rent,21106.73,Debit,Debit Card,Savings
+TXN1452,2025-01-12,Zomato,1942.25,Debit,Debit Card,Current
+TXN1058,01/28/2025,TXN-Freelance Payment,21613.06,Credit,Credit Card,Current
+TXN0890,19/10/2025,TXN-Amazon,9292.24,Debit,Net Banking,Current
+TXN1320,28-11-2025,Payment to Apollo Pharmacy,5472.99,Debit,UPI,Savings
+TXN0742,2025-04-05,Payment to Books,5858.53,Debit,Credit Card,Current
+TXN0008,09/15/2025,UPI/Reliance Fresh/Payment,3665.59,Debit,Credit Card,Savings
+TXN1253,2025-09-22,POS-House Rent,21924.08,Debit,Net Banking,Current
+TXN0668,2025-11-19,Internet Bill,"₹1,934.70",Debit,Credit Card,Current
+TXN1173,2025-09-27,UPI/Refund/Payment,15348.0,Credit,Credit Card,Savings
+TXN0358,19-10-2025,HOSPITAL,4856.59,Debit,Debit Card,Current
+TXN0784,07/26/2025,POS-Monthly Rent,12380.61,Debit,Net Banking,Savings
+TXN0736,15/11/2025,BESCOM,3362.14,Debit,Net Banking,Current
+TXN0330,2025-12-01,UPI/Salon/Payment,1249.97,Debit,UPI,Savings
+TXN1064,2025-11-25,netflix,634.72,Debit,UPI,Current
+TXN1161,2025-07-11,UPI/Monthly Salary/Payment,29236.65,Credit,Net Banking,Current
+TXN1129,2025-08-17,Payment to Salon,1781.95,Debit,Net Banking,Savings
+TXN0259,10/02/2025,DMart transaction,3930.31,Debit,Net Banking,Savings
+TXN1188,03/10/2025,POS-Monthly Rent,19120.97,Debit,Credit Card,Current
+TXN0373,06-05-2025,Medical Store,806.6,Debit,UPI,Savings
+TXN1115,2025-01-20,TXN-Hospital,2028.9,Debit,Net Banking,Current
+TXN0941,2025-03-11,APOLLO PHARMACY,2194.48,Debit,Net Banking,Current
+TXN0143,29/10/2025,salon,2903.3,Debit,Credit Card,Savings
+TXN0526,2025-05-27,TXN-Amazon,1490.94,Debit,Credit Card,Savings
+TXN1150,05/17/2025,myntra,9518.03,Debit,UPI,Current
+TXN1023,2025-08-07,bigbasket,2209.19,Debit,Debit Card,Current
+TXN1133,08-06-2025,Medical Store transaction,235.3,Debit,Credit Card,Savings
+TXN1439,09/30/2025,Internet Bill,3752.52,Debit,Debit Card,Current
+TXN0441,16/10/2025,movie tickets,,Debit,Debit Card,Current
+TXN0532,01/20/2025,Payment to Netflix,973.81,Debit,Debit Card,Savings
+TXN1215,08/02/2025,TXN-DMart,975.78,Debit,Debit Card,Savings
+TXN0227,09-07-2025,Payment to Beauty Store,1729.41,Debit,Credit Card,Savings
+TXN1273,12/09/2025,amazon,1047.66,Debit,UPI,Current
+TXN0229,13/01/2025,TXN-Zomato,1505.83,Debit,Net Banking,Savings
+TXN1432,04/19/2025,netflix,372.47,Debit,Debit Card,Savings
+TXN1313,2025-05-29,POS-Apollo Pharmacy,475.48,Debit,Net Banking,Savings
+TXN0213,2025-01-12,Payment to Udemy,1075.99,Debit,Net Banking,Savings
+TXN0886,2025-12-30,books,7657.53,Debit,Net Banking,Current
+TXN0080,2025-06-21,DMart transaction,1371.8,Debit,Debit Card,Savings
+TXN0149,19-11-2025,beauty store,1753.18,Debit,Net Banking,Current
+TXN0815,27-09-2025,BMTC,1357.01,Debit,Net Banking,Savings
+TXN0919,2025-03-01,restaurant,1375.71,Debit,Debit Card,Savings
+TXN1192,2025-06-10,Monthly Rent transaction,10571.2,Debit,UPI,Current
+TXN0672,17/06/2025,Beauty Store,811.33,Debit,UPI,Current
+TXN1168,01/31/2025,FLIPKART,9249.44,Debit,UPI,Savings
+TXN0556,04/08/2025,Payment to Apollo Pharmacy,3643.05,Debit,Net Banking,Current
+TXN0923,02/18/2025,Payment to Flipkart,7447.68,Debit,Net Banking,Savings
+TXN0134,04/10/2025,Payment to Medical Store,3065.56,Debit,Credit Card,Savings
+TXN1120,20/01/2025,TXN-Course Fee,6309.08,Debit,Debit Card,Current
+TXN0824,2025-04-30,UPI/Course Fee/Payment,6503.66,Debit,Debit Card,Savings
+TXN0409,01/10/2025,POS-House Rent,17326.25,Debit,Credit Card,Current
+TXN0369,15/08/2025,TXN-Apollo Pharmacy,2443.27,Debit,Debit Card,Savings
+TXN0508,02/24/2025,swiggy,1897.62,Debit,UPI,Savings
+TXN1363,02/06/2025,UPI/Monthly Rent/Payment,18818.82,Debit,Credit Card,Savings
+TXN0505,2025-04-23,RESTAURANT,861.45,Debit,Debit Card,Current
+TXN1348,12/29/2025,MONTHLY RENT,8754.59,Debit,Credit Card,Savings
+TXN0348,22-01-2025,Beauty Store transaction,357.24,Debit,Net Banking,Savings
+TXN0387,04-01-2025,DMart transaction,4283.92,Debit,UPI,Savings
+TXN0001,13-04-2025,POS-Reliance Fresh,4023.41,Debit,Debit Card,Savings
+TXN0361,05/07/2025,POS-BESCOM,4643.0,Debit,Debit Card,Savings
+TXN0895,06-06-2025,Payment to Beauty Store,2428.78,Debit,UPI,Savings
+TXN0829,12/10/2025,POS-IRCTC,2578.01,Debit,Credit Card,Current
+TXN1431,02/11/2025,TXN-Medical Store,4978.21,Debit,UPI,Current
+TXN0476,01/01/2025,Beauty Store,2622.7,Debit,Credit Card,Savings
+TXN1296,02/10/2025,udemy,7020.2,Debit,Credit Card,Savings
+TXN0058,2025-07-26,Payment to BigBasket,2252.2,Debit,UPI,Current
+TXN0638,04/03/2025,TXN-Uber,960.75,Debit,Net Banking,Current
+TXN1322,27/12/2025,WATER BILL,1901.83,Debit,UPI,Savings
+TXN1062,08-08-2025,Freelance Payment,53984.6,Credit,Credit Card,Current
+TXN0969,2025-10-19,Amazon,3240.35,Debit,Debit Card,Current
+TXN0173,15-07-2025,POS-Refund,50600.37,Credit,Credit Card,Savings
+TXN0451,03-07-2025,Beauty Store transaction,1556.64,Debit,Debit Card,Savings
+TXN0126,09-03-2025,UPI/Swiggy/Payment,550.77,Debit,Credit Card,Savings
+TXN1435,12/25/2025,Salon transaction,1680.0,Debit,UPI,Savings
+TXN0531,2025-07-14,DMart,3033.42,Debit,Debit Card,Savings
+TXN0858,11-07-2025,Movie Tickets,167.5,Debit,UPI,Savings
+TXN0714,01/27/2025,TXN-Movie Tickets,1315.28,Debit,Net Banking,Savings
+TXN0091,05/06/2025,TXN-Flipkart,1705.48,Debit,UPI,Current
+TXN1466,2025-12-03,TXN-Myntra,6509.92,Debit,Debit Card,Current
+TXN0182,11/14/2025,POS-Beauty Store,2524.34,Debit,UPI,Current
+TXN0876,2025-09-24,Hospital,3660.35,Debit,Net Banking,Current
+TXN1024,2025-08-18,TXN-BESCOM,1521.12,Debit,Debit Card,Current
+TXN0787,24/01/2025,Course Fee transaction,3576.3,Debit,Debit Card,Savings
+TXN0415,,Payment to Monthly Rent,15001.3,Debit,Credit Card,Current
+TXN0252,10-10-2025,TXN-Freelance Payment,42521.41,Credit,Credit Card,Savings
+TXN0070,04/18/2025,Payment to Internet Bill,1176.88,Debit,UPI,Current
+TXN0804,2025-02-10,TXN-Reliance Fresh,1386.71,Debit,Debit Card,Current
+TXN0132,20/02/2025,TXN-Beauty Store,2686.94,Debit,UPI,Current
+TXN0301,26/06/2025,POS-Netflix,627.43,Debit,Net Banking,Savings
+TXN1034,2025-04-22,Reliance Fresh transaction,3739.31,Debit,Debit Card,Savings
+TXN0327,11/02/2025,Monthly Rent,18028.6,Debit,Credit Card,Savings
+TXN1480,12-06-2025,UPI/Beauty Store/Payment,2993.68,Debit,Net Banking,Current
+TXN1125,07/07/2025,HOSPITAL,4785.76,Debit,Net Banking,Current
+TXN0500,07-06-2025,UPI/Netflix/Payment,366.96,Debit,Debit Card,Savings
+TXN0342,2025-07-03,Payment to Monthly Rent,14998.24,Debit,Debit Card,Savings
+TXN0833,2025-07-25,bescom,3534.58,Debit,Credit Card,Current
+TXN0365,2025-07-06,Payment to Amazon,2748.64,Debit,Credit Card,Savings
+TXN0496,18-02-2025,Restaurant,669.23,Debit,Debit Card,Savings
+TXN1410,31-01-2025,Payment to Myntra,6976.26,Debit,UPI,Savings
+TXN0339,04/21/2025,POS-Movie Tickets,280.43,Debit,Debit Card,Savings
+TXN0422,11/16/2025,INTERNET BILL,3973.12,Debit,UPI,Savings
+TXN0165,07/05/2025,Amazon transaction,5563.65,Debit,Net Banking,Savings
+TXN0029,23-02-2025,UPI/Reliance Fresh/Payment,2824.21,Debit,Debit Card,Savings
+TXN0517,17/08/2025,TXN-Swiggy,439.23,Debit,Debit Card,Savings
+TXN0194,04/04/2025,Spotify transaction,1297.64,Debit,UPI,Current
+TXN0988,13/09/2025,House Rent,23856.42,Debit,Net Banking,Current
+TXN1377,2025-02-20,TXN-Zomato,1835.25,Debit,Credit Card,Savings
+TXN0946,18/08/2025,Udemy,4864.65,Debit,Credit Card,Savings
+TXN1376,23/09/2025,Freelance Payment transaction,30378.14,Credit,UPI,Current
+TXN0170,11-04-2025,Payment to Netflix,831.14,Debit,Debit Card,Savings
+TXN0168,06/29/2025,POS-Refund,2810.67,Credit,Debit Card,Current
+TXN0653,12/23/2025,refund,5943.47,Credit,Debit Card,Current
+TXN0174,12/16/2025,UPI/Swiggy/Payment,1127.21,Debit,Net Banking,Current
+TXN0519,09/21/2025,Beauty Store transaction,388.38,Debit,Net Banking,Savings
+TXN1227,10/24/2025,UPI/Salon/Payment,1775.02,Debit,Credit Card,Current
+TXN1194,23/11/2025,Payment to House Rent,19623.82,Debit,UPI,Savings
+TXN0913,09/01/2025,water bill,3339.05,Debit,Net Banking,Savings
+TXN0492,18-02-2025,AMAZON,2026.95,Debit,Debit Card,Savings
+TXN0954,05/02/2025,TXN-Salon,2888.83,Debit,Debit Card,Current
+TXN0074,2025-07-09,TXN-Beauty Store,419.15,Debit,Net Banking,Current
+TXN1472,27-07-2025,Refund transaction,45874.49,Credit,Debit Card,Savings
+TXN0588,22-03-2025,BEAUTY STORE,2010.47,Debit,UPI,Current
+TXN0751,30-08-2025,UPI/Ola/Payment,1339.52,Debit,Credit Card,Savings
+TXN0658,01/09/2025,bigbasket,1779.45,Debit,UPI,Savings
+TXN0843,08/01/2025,Reliance Fresh transaction,4855.58,Debit,Credit Card,Savings
+TXN0235,08/21/2025,Internet Bill,4281.57,Debit,Credit Card,Savings
+TXN0733,30-09-2025,UPI/House Rent/Payment,18324.21,Debit,Net Banking,Current
+TXN0215,04/02/2025,Salon,1076.01,Debit,Debit Card,Current
+TXN0163,18-11-2025,POS-BigBasket,2304.68,Debit,Debit Card,Savings
+TXN0133,2025-10-10,TXN-Hospital,2662.93,Debit,Net Banking,Savings
+TXN1160,18/02/2025,BMTC transaction,1768.96,Debit,Credit Card,Current
+TXN0223,2025-12-23,Payment to Myntra,7580.96,Debit,Debit Card,Current
+TXN1241,05/17/2025,Water Bill,"₹4,076.94",Debit,Credit Card,Savings
+TXN0935,2025-01-19,internet bill,3135.13,Debit,UPI,Current
+TXN0186,2025-02-17,bescom,1159.47,Debit,Debit Card,Savings
+TXN0042,23/11/2025,Reliance Fresh,2232.33,Debit,Credit Card,Savings
+TXN0693,11/15/2025,POS-Uber,1599.0,Debit,UPI,Savings
+TXN0109,25/10/2025,TXN-BESCOM,1512.33,Debit,Debit Card,Current
+TXN0039,05/08/2025,apollo pharmacy,1757.51,Debit,Net Banking,Savings
+TXN0569,10-03-2025,netflix,777.26,Debit,Credit Card,Current
+TXN1010,09/20/2025,POS-Restaurant,1415.11,Debit,Net Banking,Current
+TXN1282,14-05-2025,UPI/Salon/Payment,2045.12,Debit,Net Banking,Savings
+TXN1457,12-04-2025,Payment to BigBasket,2707.73,Debit,UPI,Savings
+TXN0484,2025-07-29,udemy,4002.44,Debit,Credit Card,Current
+TXN0469,02-04-2025,zomato,811.43,Debit,Net Banking,Savings
+TXN0891,28-09-2025,TXN-Reliance Fresh,1146.34,Debit,Debit Card,Savings
+TXN0948,2025-02-27,Hospital transaction,2064.71,Debit,Debit Card,Savings
+TXN0025,2025-09-21,TXN-Swiggy,165.34,Debit,UPI,Savings
+TXN1025,2025-05-18,Payment to Freelance Payment,41018.0,Credit,Debit Card,Savings
+TXN1206,2025-03-17,TXN-Udemy,779.5,Debit,Net Banking,Current
+TXN0069,05/14/2025,UPI/Apollo Pharmacy/Payment,2793.55,Debit,Credit Card,Current
+TXN0885,11/22/2025,Payment to Movie Tickets,1145.63,Debit,UPI,Current
+TXN1280,09/09/2025,Hospital,4023.41,Debit,Net Banking,Current
+TXN0367,2025-08-26,Salon transaction,2273.89,Debit,Net Banking,Savings
+TXN0506,2025-06-15,Salon transaction,2319.53,Debit,Debit Card,Savings
+TXN0851,20/08/2025,TXN-Zomato,1560.19,Debit,Net Banking,Savings
+TXN1331,2025-06-11,UPI/Internet Bill/Payment,2522.62,Debit,UPI,Savings
+TXN0384,17/08/2025,Monthly Salary,56054.66,Credit,UPI,Savings
+TXN0735,06/15/2025,Monthly Rent transaction,11834.18,Debit,UPI,Savings
+TXN0718,19/09/2025,TXN-Beauty Store,2304.27,Debit,Debit Card,Savings
+TXN1351,2025-01-17,Payment to Medical Store,771.65,Debit,Credit Card,Current
+TXN0455,05-04-2025,house rent,18173.53,Debit,Credit Card,Savings
+TXN0265,28-05-2025,BESCOM,858.44,Debit,Credit Card,Current
+TXN0076,26/04/2025,BEAUTY STORE,1122.45,Debit,Debit Card,Current
+TXN0915,03/13/2025,Payment to Netflix,1177.92,Debit,Net Banking,Current
+TXN0233,08-12-2025,UPI/House Rent/Payment,13059.8,Debit,Net Banking,Current
+TXN0445,16/10/2025,spotify,146.95,Debit,UPI,Savings
+TXN0396,04-04-2025,Myntra,1957.61,Debit,Debit Card,Current
+TXN0177,04/05/2025,Payment to Netflix,1100.43,Debit,Debit Card,Savings
+TXN1326,06-06-2025,DMart transaction,3270.11,Debit,Credit Card,Savings
+TXN1417,09/19/2025,Ola transaction,3037.04,Debit,Debit Card,Savings
+TXN1048,10/03/2025,MONTHLY RENT,20536.37,Debit,UPI,Savings
+TXN0596,07/09/2025,POS-Netflix,538.0,Debit,Debit Card,Current
+TXN0062,2025-04-06,Zomato,1421.48,Debit,Net Banking,Savings
+TXN0873,12/11/2025,Ola,"₹2,216.57",Debit,Net Banking,Savings
+TXN1132,06/07/2025,Payment to House Rent,21684.81,Debit,UPI,Current
+TXN1422,2025-07-15,TXN-DMart,4975.32,Debit,UPI,Savings
+TXN0279,14-01-2025,TXN-Water Bill,1684.12,Debit,UPI,Savings
+TXN0037,07/27/2025,Udemy,6054.36,Debit,UPI,Savings
+TXN0663,06/02/2025,Monthly Salary,13600.9,Credit,Credit Card,Savings
+TXN1367,20/11/2025,Monthly Rent,14525.26,Debit,Credit Card,Current
+TXN1099,30-01-2025,dmart,4391.95,Debit,Credit Card,Current
+TXN0978,11-04-2025,RELIANCE FRESH,2077.01,Debit,UPI,Savings
+TXN0739,07/24/2025,UPI/BigBasket/Payment,917.99,Debit,UPI,Savings
+TXN0192,2025-03-27,INTERNET BILL,367.65,Debit,Net Banking,Savings
+TXN0920,11-12-2025,Udemy,1035.62,Debit,Credit Card,Savings
+TXN0457,10-10-2025,RESTAURANT,756.82,Debit,Net Banking,Current
+TXN0676,06/19/2025,BMTC,468.04,Debit,UPI,Savings
+TXN0761,2025-01-09,Payment to Medical Store,5623.65,Debit,Credit Card,Current
+TXN1446,05-03-2025,DMART,"₹3,046.47",Debit,Net Banking,Current
+TXN0729,2025-07-18,POS-Beauty Store,1916.04,Debit,Net Banking,Current
+TXN0413,2025-04-11,Hospital transaction,115.99,Debit,Credit Card,Current
+TXN0826,18/04/2025,apollo pharmacy,3285.44,Debit,Debit Card,Current
+TXN0617,10/29/2025,BigBasket transaction,1883.42,Debit,UPI,Current
+TXN0115,01/09/2025,UPI/Uber/Payment,1151.54,Debit,Credit Card,Savings
+TXN0418,2025-08-24,TXN-Udemy,3445.59,Debit,Debit Card,Current
+TXN1444,05-01-2025,Payment to Swiggy,1003.54,Debit,Debit Card,Current
+TXN0970,24-04-2025,UPI/Flipkart/Payment,3614.24,Debit,Net Banking,Current
+TXN0605,08-04-2025,Swiggy transaction,1781.5,Debit,Net Banking,Current
+TXN1450,05/01/2025,BMTC transaction,3187.13,Debit,Net Banking,Savings
+TXN0090,12-08-2025,Bank Interest transaction,54541.82,Credit,Net Banking,Savings
+TXN0849,2025-04-24,Payment to Ola,1014.38,Debit,Debit Card,Savings
+TXN1158,2025-02-04,UPI/Hospital/Payment,2634.98,Debit,Credit Card,Savings
+TXN1449,09/03/2025,UPI/Ola/Payment,566.08,Debit,UPI,Savings
+TXN0754,18/03/2025,POS-Water Bill,669.32,Debit,Net Banking,Savings
+TXN0499,30/07/2025,POS-Myntra,3689.05,Debit,Debit Card,Current
+TXN0012,24-08-2025,Payment to Freelance Payment,1872.21,Credit,UPI,Savings
+TXN0397,03/03/2025,Ola transaction,3721.04,Debit,UPI,Current
+TXN0285,02-05-2025,Payment to House Rent,11198.06,Debit,Debit Card,Savings
+TXN1067,2025-06-18,COURSE FEE,7690.66,Debit,Net Banking,Savings
+TXN0691,22-11-2025,TXN-Salon,921.69,Debit,UPI,Current
+TXN1244,21-01-2025,Payment to Swiggy,1477.85,Debit,Debit Card,Current
+TXN1419,2025-05-02,Reliance Fresh transaction,757.47,Debit,Credit Card,Savings
+TXN0690,2025-12-10,UPI/Beauty Store/Payment,2474.17,Debit,UPI,Savings
+TXN0852,2025-11-24,UPI/Udemy/Payment,6425.43,Debit,Credit Card,Current
+TXN0160,01/20/2025,UPI/Apollo Pharmacy/Payment,3934.79,Debit,Net Banking,Savings
+TXN0896,18-10-2025,POS-House Rent,17875.84,Debit,Debit Card,Current
+TXN1203,2025-02-26,Ola transaction,2692.64,Debit,Net Banking,Current
+TXN0258,19/10/2025,BEAUTY STORE,1191.15,Debit,Credit Card,Savings
+TXN0336,02/03/2025,Bank Interest,37437.94,Credit,UPI,Current
+TXN1423,07/20/2025,house rent,24728.22,Debit,UPI,Savings
+TXN1040,09/05/2025,Payment to Reliance Fresh,4082.64,Debit,UPI,Savings
+TXN0516,23/02/2025,HOSPITAL,2101.7,Debit,Credit Card,Savings
+TXN1016,27-06-2025,spotify,282.99,Debit,Debit Card,Savings
+TXN0769,11/10/2025,UPI/Internet Bill/Payment,3984.01,Debit,Debit Card,Current
+TXN1332,12/27/2025,UPI/Restaurant/Payment,1061.91,Debit,Debit Card,Current
+TXN0762,12/25/2025,,18420.05,Debit,UPI,Current
+TXN1114,01-05-2025,TXN-Medical Store,5752.63,Debit,Credit Card,Current
+TXN0522,14/06/2025,Course Fee,1386.33,Debit,UPI,Current
+TXN0023,2025-12-12,Books,1052.08,Debit,Credit Card,Current
+TXN0357,2025-03-02,Payment to Monthly Rent,8044.12,Debit,Net Banking,Current
+TXN1287,2025-01-30,restaurant,1624.47,Debit,Credit Card,Savings
+TXN0341,08/01/2025,COURSE FEE,"₹1,686.52",Debit,Net Banking,Savings
+TXN0432,2025-06-28,Netflix transaction,973.74,Debit,Debit Card,Savings
+TXN0474,2025-12-12,House Rent transaction,22261.27,Debit,Credit Card,Current
+TXN0218,04/25/2025,BMTC,1163.33,Debit,Net Banking,Savings
+TXN0912,08/08/2025,WATER BILL,1371.97,Debit,Debit Card,Current
+TXN1218,01/26/2025,UPI/Freelance Payment/Payment,33699.85,Credit,Debit Card,Savings
+TXN1012,17-09-2025,house rent,24943.85,Debit,Net Banking,Savings
+TXN1474,06/20/2025,Payment to Uber,3494.59,Debit,Debit Card,Current
+TXN0094,11/20/2025,monthly rent,9374.51,Debit,UPI,Current
+TXN1009,09/07/2025,BIGBASKET,1473.86,Debit,UPI,Savings
+TXN1071,2025-09-15,Movie Tickets transaction,942.63,Debit,Net Banking,Current
+TXN1093,10-10-2025,POS-House Rent,24407.21,Debit,Debit Card,Savings
+TXN0697,20-11-2025,Payment to Spotify,521.35,Debit,Credit Card,Current
+TXN0997,02-04-2025,POS-Books,2700.98,Debit,Net Banking,Current
+TXN0154,10/26/2025,netflix,1092.48,Debit,Net Banking,Savings
+TXN1100,08/10/2025,UPI/Books/Payment,6160.64,Debit,UPI,Savings
+TXN1315,21/06/2025,POS-Salon,₹433.31,Debit,Debit Card,Savings
+TXN0713,25/03/2025,UPI/Restaurant/Payment,1343.57,Debit,Net Banking,Current
+TXN0790,2025-02-19,swiggy,1747.36,Debit,Credit Card,Savings
+TXN0581,12/04/2025,beauty store,1811.67,Debit,Net Banking,Current
+TXN0704,01/07/2025,TXN-House Rent,9115.64,Debit,Credit Card,Savings
+TXN1274,08/03/2025,POS-Water Bill,3562.51,Debit,Net Banking,Savings
+TXN0488,2025-06-29,POS-Internet Bill,2268.95,Debit,Debit Card,Current
+TXN0560,05/03/2025,TXN-Course Fee,3024.81,Debit,Debit Card,Current
+TXN0802,14/01/2025,Freelance Payment transaction,58298.01,Credit,Credit Card,Savings
+TXN0513,15-12-2025,POS-Reliance Fresh,2158.33,Debit,Credit Card,Savings
+TXN0634,11/01/2025,BANK INTEREST,54271.58,Credit,Net Banking,Savings
+TXN1122,2025-08-18,Monthly Salary transaction,25051.0,Credit,UPI,Current
+TXN1353,02-07-2025,BESCOM,4408.85,Debit,Credit Card,Savings
+TXN0791,2025-04-06,POS-Beauty Store,1805.37,Debit,Net Banking,Savings
+TXN0117,11-05-2025,POS-Books,6893.7,Debit,UPI,Savings
+TXN0741,16/11/2025,UDEMY,3345.7,Debit,UPI,Current
+TXN1082,29-04-2025,house rent,22947.57,Debit,Credit Card,Current
+TXN0831,02-09-2025,POS-Amazon,1158.99,Debit,Debit Card,Savings
+TXN0120,04/14/2025,POS-Reliance Fresh,3110.86,Debit,Net Banking,Current
+TXN0657,14-08-2025,POS-Medical Store,5186.55,Debit,Net Banking,Savings
+TXN0636,02/21/2025,spotify,190.98,Debit,UPI,Current
+TXN0370,2025-07-11,Monthly Rent,129176.0,Debit,Net Banking,Current
+TXN0269,2025-07-10,Payment to BMTC,1936.97,Debit,UPI,Current
+TXN0656,17/05/2025,INTERNET BILL,508.57,Debit,Credit Card,Current
+TXN0936,12/04/2025,ZOMATO,1198.94,Debit,Credit Card,Current
+TXN0823,14/06/2025,UPI/Amazon/Payment,7883.37,Debit,UPI,Savings
+TXN0867,06/10/2025,Payment to House Rent,15404.92,Debit,UPI,Savings
+TXN0047,19-08-2025,POS-Apollo Pharmacy,3941.35,Debit,Net Banking,Current
+TXN1306,05/05/2025,TXN-Medical Store,3600.01,Debit,Net Banking,Savings
+TXN0992,2025-12-02,APOLLO PHARMACY,4612.38,Debit,Credit Card,Current
+TXN0877,20-04-2025,SALON,1963.47,Debit,Net Banking,Current
+TXN0774,2025-05-02,TXN-Spotify,560.62,Debit,Net Banking,Savings
+TXN0071,13-10-2025,Hospital transaction,5311.35,Debit,Credit Card,Savings
+TXN0005,2025-11-27,Payment to House Rent,15807.23,Debit,,Savings
+TXN1004,2025-09-23,SALON,714.09,Debit,Debit Card,Current
+TXN1317,11/20/2025,BigBasket transaction,4369.05,Debit,Net Banking,Current
+TXN0264,08-08-2025,Payment to BESCOM,2985.92,Debit,Debit Card,Savings
+TXN1197,01/28/2025,Zomato,1473.35,Debit,Credit Card,Savings
+TXN1385,17-11-2025,TXN-DMart,₹605.08,Debit,UPI,Current
+TXN0444,07-04-2025,Refund transaction,42565.34,Credit,Net Banking,Current
+TXN1003,05-01-2025,zomato,1583.45,Debit,UPI,Savings
+TXN1078,24-04-2025,POS-Netflix,1420.31,Debit,Net Banking,Savings
+TXN0838,08/02/2025,UPI/Monthly Salary/Payment,27557.02,Credit,UPI,Current
+TXN1355,05/27/2025,salon,1406.73,Debit,Net Banking,Current
+TXN0305,04/08/2025,TXN-Zomato,169.96,Debit,Debit Card,Savings
+TXN1245,2025-06-11,COURSE FEE,1577.85,Debit,Debit Card,Current
+TXN0314,2025-07-24,beauty store,700.96,Debit,Net Banking,Current
+TXN0150,07-10-2025,Books transaction,1908.67,Debit,Net Banking,Current
+TXN1149,2025-05-04,dmart,2042.4,Debit,Credit Card,Savings
+TXN0575,14/03/2025,TXN-Medical Store,543.31,Debit,Credit Card,Savings
+TXN0051,03/03/2025,POS-Udemy,2803.91,Debit,UPI,Savings
+TXN1270,2025-09-05,TXN-Monthly Rent,9183.9,Debit,Debit Card,Savings
+TXN0727,08-01-2025,RELIANCE FRESH,3900.42,Debit,UPI,Current
+TXN0834,03/10/2025,POS-Ola,3947.19,Debit,Credit Card,Savings
+TXN1116,08/31/2025,MONTHLY RENT,22313.5,Debit,UPI,Current
+TXN0471,23/10/2025,Amazon transaction,8452.26,Debit,Debit Card,Savings
+TXN0972,09/06/2025,Internet Bill,2902.87,Debit,UPI,Current
+TXN0654,04/15/2025,Payment to Course Fee,3312.01,Debit,Debit Card,Savings
+TXN0400,27-10-2025,Zomato transaction,489.65,Debit,Credit Card,Savings
+TXN0512,2025-10-15,BESCOM,3665.07,Debit,Debit Card,Current
+TXN0321,08/10/2025,Beauty Store,2396.27,Debit,Debit Card,Savings
+TXN0020,06/16/2025,Payment to Course Fee,402.14,Debit,UPI,Current
+TXN0685,2025-01-12,bigbasket,230.65,Debit,Debit Card,Savings
+TXN0036,2025-07-09,TXN-Monthly Rent,13530.62,Debit,Debit Card,Savings
+TXN0903,08-06-2025,POS-House Rent,20053.79,Debit,Debit Card,Savings
+TXN0828,20-10-2025,Medical Store transaction,5625.97,Debit,Credit Card,Savings
+TXN1360,28-08-2025,POS-House Rent,13044.37,Debit,Net Banking,Current
+TXN0408,10-06-2025,HOSPITAL,2278.46,Debit,Debit Card,Savings
+TXN0921,13/06/2025,Payment to Salon,534.14,Debit,Net Banking,Savings
+TXN0538,30-04-2025,amazon,9858.06,Debit,UPI,Current
+TXN0759,11/01/2025,beauty store,2859.49,Debit,Credit Card,Savings
+TXN1063,05/16/2025,myntra,7761.46,Debit,Net Banking,Current
+TXN0246,2025-08-23,UPI/Netflix/Payment,1088.16,Debit,Credit Card,Current
+TXN1128,14-01-2025,salon,2197.87,Debit,Credit Card,Current
+TXN0785,11/28/2025,POS-Spotify,343.87,Debit,UPI,Current
+TXN0490,10/12/2025,MYNTRA,5931.71,Debit,Credit Card,Savings
+TXN0155,2025-02-08,Flipkart transaction,"₹3,147.84",Debit,UPI,Current
+TXN0962,04/14/2025,Myntra,494.26,Debit,Credit Card,Current
+TXN0854,14/10/2025,POS-Amazon,6691.19,Debit,UPI,Current
+TXN0626,26-05-2025,Swiggy,543.85,Debit,Debit Card,Savings
+TXN0686,12-08-2025,course fee,947.56,Debit,Credit Card,Current
+TXN0570,07/09/2025,Beauty Store,190.43,Debit,Net Banking,Current
+TXN1442,2025-10-02,irctc,845.18,Debit,Net Banking,Current
+TXN0018,11/05/2025,MONTHLY RENT,22618.99,Debit,Net Banking,Current
+TXN0128,15-05-2025,POS-Beauty Store,2190.73,Debit,UPI,Savings
+TXN1489,07/13/2025,medical store,715.98,Debit,UPI,Savings
+TXN0928,03/19/2025,DMart transaction,3233.67,Debit,UPI,Savings
+TXN0981,18/10/2025,TXN-Restaurant,1381.18,Debit,Credit Card,Current
+TXN1485,06/02/2025,IRCTC,121251.0,Debit,Debit Card,Current
+TXN0191,2025-03-17,MEDICAL STORE,3439.62,Debit,UPI,Current
+TXN1140,02-07-2025,POS-Restaurant,1497.46,Debit,Credit Card,Current
+TXN0993,25/01/2025,UPI/Spotify/Payment,1032.83,Debit,Debit Card,Savings
+TXN1479,02/26/2025,Payment to House Rent,21487.7,Debit,Credit Card,Savings
+TXN1266,04/18/2025,HOSPITAL,2880.59,Debit,UPI,Savings
+TXN0607,02-07-2025,UPI/BigBasket/Payment,2141.53,Debit,UPI,Savings
+TXN0181,17/08/2025,course fee,1719.37,Debit,Net Banking,Savings
+TXN0302,2025-10-09,BigBasket transaction,2028.28,Debit,Net Banking,Savings
+TXN0497,08/12/2025,BIGBASKET,521.97,Debit,Net Banking,Current
+TXN1346,07-12-2025,bmtc,1782.23,Debit,Credit Card,Savings
+TXN1271,20-07-2025,Spotify,1017.4,Debit,Debit Card,Current
+TXN1254,14/05/2025,Payment to Course Fee,5768.87,Debit,Credit Card,Savings
+TXN0518,07-04-2025,BANK INTEREST,33624.93,Credit,UPI,Current
+TXN1070,05/20/2025,TXN-Water Bill,2529.38,Debit,UPI,Savings
+TXN0477,24/02/2025,Udemy transaction,2050.95,Debit,Credit Card,Savings
+TXN0158,13/01/2025,TXN-Monthly Salary,5354.85,Credit,Debit Card,Current
+TXN1196,02/03/2025,Salon transaction,759.49,Debit,UPI,Savings
+TXN0017,01-09-2025,MONTHLY RENT,18071.05,Debit,UPI,Savings
+TXN1073,2025-10-15,Payment to Flipkart,6280.05,Debit,UPI,Current
+TXN0547,2025-08-03,Payment to Monthly Salary,41149.44,Credit,Debit Card,Current
+TXN0659,2025-01-25,POS-Monthly Rent,17364.58,Debit,Debit Card,Savings
+TXN1240,03/09/2025,SALON,2584.93,Debit,Debit Card,Current
+TXN1020,01/14/2025,Beauty Store transaction,612.97,Debit,Debit Card,Current
+TXN1272,01-01-2025,Monthly Salary transaction,50303.95,Credit,UPI,Savings
+TXN0960,05/24/2025,flipkart,4010.5,Debit,UPI,Current
+TXN1425,06-05-2025,Ola transaction,1588.45,Debit,Debit Card,Savings
+TXN0284,06/05/2025,Payment to Internet Bill,1877.6,Debit,UPI,Current
+TXN0798,09-02-2025,TXN-IRCTC,3352.19,Debit,Debit Card,Savings
+TXN0226,2025-04-06,SALON,1088.33,Debit,Debit Card,Current
+TXN0027,19-02-2025,POS-Freelance Payment,39920.08,Credit,Net Banking,Current
+TXN0438,05/14/2025,POS-Salon,1065.17,Debit,UPI,Savings
+TXN1473,2025-01-22,AMAZON,6970.9,Debit,UPI,Current
+TXN0230,12/21/2025,AMAZON,1300.3,Debit,Net Banking,Current
+TXN0038,02/22/2025,freelance payment,35411.69,Credit,Net Banking,Current
+TXN0750,2025-05-28,POS-BESCOM,1926.28,Debit,Debit Card,Savings
+TXN1046,19-07-2025,POS-Zomato,531.23,Debit,Net Banking,Current
+TXN0470,20/02/2025,RESTAURANT,1499.24,Debit,UPI,Current
+TXN1294,2025-03-04,POS-Uber,2258.78,Debit,UPI,Savings
+TXN1488,2025-09-14,Payment to Uber,3391.39,Debit,UPI,Savings
+TXN0688,17-01-2025,BEAUTY STORE,435.95,Debit,Credit Card,Savings
+TXN1394,12/30/2025,Payment to Spotify,1217.73,Debit,Net Banking,Savings
+TXN0640,26/11/2025,DMart transaction,425.34,Debit,Net Banking,Savings
+TXN1310,06/07/2025,POS-Uber,1745.27,Debit,Credit Card,Savings
+TXN1219,2025-03-07,BEAUTY STORE,289.09,Debit,Net Banking,Savings
+TXN1159,10/03/2025,Water Bill,4257.09,Debit,UPI,Savings
+TXN1458,08/04/2025,medical store,2703.22,Debit,UPI,Savings
+TXN1379,25-03-2025,POS-Zomato,1311.97,Debit,Debit Card,Savings
+TXN0801,28-03-2025,Payment to Amazon,6435.64,Debit,UPI,Savings
+TXN0161,2025-05-22,Restaurant transaction,1791.01,Debit,Debit Card,Current
+TXN0957,06/07/2025,TXN-Course Fee,3767.86,Debit,UPI,Savings
+TXN1187,11/10/2025,POS-Apollo Pharmacy,5879.35,Debit,UPI,Current
+TXN0822,24-06-2025,Hospital,4016.45,Debit,Credit Card,Savings
+TXN1286,09/07/2025,Course Fee transaction,3229.08,Debit,Credit Card,Savings
+TXN0878,09/22/2025,DMart transaction,2022.97,Debit,UPI,Current
+TXN0914,01/05/2025,Payment to Myntra,8446.65,Debit,UPI,Current
+TXN0153,30-09-2025,Payment to DMart,4273.62,Debit,UPI,Current
+TXN1389,2025-10-21,House Rent transaction,22375.27,Debit,UPI,Savings
+TXN0510,11/06/2025,POS-IRCTC,1664.5,Debit,Net Banking,Current
+TXN1136,2025-04-19,POS-BESCOM,3805.85,Debit,Credit Card,Current
+TXN1251,03-06-2025,RELIANCE FRESH,581.15,Debit,UPI,Current
+TXN1273,12/09/2025,amazon,1047.66,Debit,UPI,Current
+TXN0104,05/27/2025,HOSPITAL,,Debit,Net Banking,Current
+TXN0587,21/09/2025,UPI/Spotify/Payment,102722.0,Debit,Net Banking,Current
+TXN1344,09/07/2025,POS-Swiggy,1683.3,Debit,Net Banking,Savings
+TXN1144,2025-11-09,water bill,4685.63,Debit,Debit Card,Savings
+TXN0054,15-08-2025,MONTHLY SALARY,7615.86,Credit,Net Banking,Current
+TXN0152,05/07/2025,Movie Tickets transaction,825.66,Debit,Net Banking,Savings
+TXN0404,01/01/2025,WATER BILL,3169.91,Debit,UPI,Savings
+TXN1470,01/13/2025,MOVIE TICKETS,1460.15,Debit,Debit Card,Current
+TXN0208,06/12/2025,BEAUTY STORE,1965.54,Debit,Debit Card,Savings
+TXN1433,07-12-2025,Payment to Books,2936.85,Debit,Net Banking,Current
+TXN1123,25-12-2025,TXN-Hospital,118.99,Debit,UPI,Savings
+TXN1334,2025-08-02,dmart,1421.08,Debit,Credit Card,Current
+TXN0009,21-10-2025,POS-Zomato,101.48,Debit,Net Banking,Current
+TXN1015,04-05-2025,BMTC,3399.66,Debit,Debit Card,Savings
+TXN1359,2025-04-19,medical store,3686.64,Debit,Credit Card,Current
+TXN1061,2025-05-18,TXN-Refund,1746.23,Credit,Debit Card,Current
+TXN0453,16-02-2025,POS-Flipkart,4266.87,Debit,UPI,Savings
+TXN0254,12/05/2025,UPI/Bank Interest/Payment,35087.67,Credit,UPI,Current
+TXN0897,16/04/2025,BESCOM,3168.57,Debit,Credit Card,Current
+TXN1324,2025-08-20,BMTC,3795.03,Debit,Credit Card,Savings
+TXN0881,02-06-2025,reliance fresh,2024.94,Debit,Net Banking,Current
+TXN1429,11/06/2025,HOSPITAL,1093.19,Debit,Credit Card,Savings
+TXN0624,03-01-2025,TXN-Flipkart,4832.91,Debit,UPI,Savings
+TXN0346,2025-10-04,MYNTRA,1938.67,Debit,Credit Card,Current
+TXN1302,05/11/2025,Monthly Rent transaction,13053.04,Debit,Debit Card,Current
+TXN0263,22/06/2025,Netflix transaction,115.9,Debit,Credit Card,Current
+TXN0151,2025-12-08,UPI/IRCTC/Payment,1466.65,Debit,Net Banking,Savings
+TXN0473,29-10-2025,TXN-Monthly Rent,12010.4,Debit,Debit Card,Savings
+TXN0641,2025-11-09,POS-DMart,1258.33,Debit,Debit Card,Current
+TXN1500,24-12-2025,BESCOM,536.06,Debit,Debit Card,Savings
+TXN1426,04/19/2025,UPI/Beauty Store/Payment,2915.15,Debit,Credit Card,Current
+TXN0551,01/17/2025,AMAZON,4230.91,Debit,UPI,Current
+TXN0929,11/09/2025,Payment to Monthly Rent,10410.16,Debit,Credit Card,Current
+TXN0489,2025-12-10,MYNTRA,3321.29,Debit,UPI,Current
+TXN1372,2025-05-23,Payment to Udemy,6073.85,Debit,Debit Card,Savings
+TXN1172,06/12/2025,Freelance Payment,16898.93,Credit,UPI,Savings
+TXN0147,08/05/2025,SALON,"₹1,180.79",Debit,Credit Card,Current
+TXN0403,23-04-2025,zomato,1106.7,Debit,Net Banking,Savings
+TXN0955,14/10/2025,Payment to Books,6112.25,Debit,UPI,Savings
+TXN1421,04/02/2025,UPI/Freelance Payment/Payment,53360.02,Credit,Net Banking,Current
+TXN0660,14/08/2025,Amazon,4262.0,Debit,Credit Card,Current
+TXN0464,21-04-2025,monthly rent,20343.62,Debit,Credit Card,Savings
+TXN0187,08/25/2025,UPI/Udemy/Payment,2455.49,Debit,Debit Card,Current
+TXN1148,17-07-2025,TXN-BMTC,3964.95,Debit,Net Banking,Current
+TXN1225,07/16/2025,TXN-Netflix,1450.27,Debit,Net Banking,Savings
+TXN0609,04-01-2025,POS-Books,6388.57,Debit,Debit Card,Savings
+TXN0144,04/09/2025,SWIGGY,1962.63,Debit,Net Banking,Savings
+TXN0752,01/02/2025,bmtc,2160.26,Debit,UPI,Savings
+TXN0982,07-06-2025,water bill,3690.68,Debit,UPI,Current
+TXN0198,23/12/2025,Payment to IRCTC,1624.09,Debit,Net Banking,Current
+TXN0884,12/02/2025,Payment to Zomato,1553.28,Debit,Debit Card,Savings
+TXN0280,2025-01-01,POS-Hospital,3802.59,Debit,Debit Card,Savings
+TXN0294,03/23/2025,house rent,15082.86,Debit,Credit Card,Savings
+TXN1380,27/04/2025,TXN-Udemy,7248.89,Debit,UPI,Current
+TXN0401,28-04-2025,UPI/Spotify/Payment,1095.33,Debit,Credit Card,Current
+TXN0123,2025-12-04,BEAUTY STORE,1508.28,Debit,Debit Card,Savings
+TXN1208,2025-05-18,Medical Store transaction,5870.56,Debit,UPI,Savings
+TXN0203,09/14/2025,Medical Store,3282.33,Debit,Credit Card,Current
+TXN0836,05/06/2025,POS-Salon,2860.25,Debit,UPI,Current
+TXN0247,2025-08-27,Payment to Freelance Payment,9008.01,Credit,Net Banking,Current
+TXN1495,17-10-2025,POS-Beauty Store,117.66,Debit,UPI,Savings
+TXN1424,18/03/2025,OLA,2447.17,Debit,Net Banking,Current
+TXN1154,04/23/2025,TXN-Beauty Store,1798.85,Debit,UPI,Savings
+TXN0385,30/05/2025,UPI/Apollo Pharmacy/Payment,1429.46,Debit,UPI,Savings
+TXN1487,08/05/2025,TXN-Movie Tickets,1232.86,Debit,Credit Card,Savings
+TXN0855,22/02/2025,DMart transaction,3401.46,Debit,Credit Card,Current
+TXN0220,2025-04-24,HOSPITAL,3810.76,Debit,Net Banking,Savings
+TXN0642,08/29/2025,Bank Interest,57457.58,Credit,Debit Card,Current
+TXN0002,2025-09-28,RESTAURANT,1490.79,Debit,Net Banking,Savings
+TXN0113,31/10/2025,Payment to Myntra,9664.57,Debit,Net Banking,Current
+TXN0699,2025-07-12,RESTAURANT,210.05,Debit,UPI,Savings
+TXN1447,12/20/2025,apollo pharmacy,4360.65,Debit,Credit Card,Savings
+TXN0952,10/13/2025,Hospital transaction,2068.06,Debit,Debit Card,Current
+TXN1498,25-05-2025,TXN-Books,4154.81,Debit,UPI,Savings
+TXN1292,02-10-2025,COURSE FEE,6497.78,Debit,Credit Card,Savings
+TXN1369,2025-05-27,UPI/Ola/Payment,2405.47,Debit,Net Banking,Savings
+TXN0442,19-08-2025,TXN-Monthly Rent,17743.56,Debit,UPI,Current
+TXN1137,11/10/2025,UPI/Restaurant/Payment,1444.59,Debit,Credit Card,Current
+TXN1257,2025-05-11,Amazon,8834.27,Debit,Credit Card,Current
+TXN0664,2025-10-11,Payment to Netflix,206.58,Debit,Debit Card,Savings
+TXN1388,2025-10-06,UPI/Monthly Rent/Payment,21884.29,Debit,Debit Card,Current
+TXN1258,13-10-2025,UPI/Monthly Rent/Payment,10953.95,Debit,UPI,Current
+TXN1347,11-07-2025,POS-DMart,2660.81,Debit,UPI,Savings
+TXN0318,28-04-2025,beauty store,2510.98,Debit,Net Banking,Savings
+TXN0649,2025-05-25,TXN-Udemy,1485.0,Debit,UPI,Savings
+TXN0710,08/02/2025,TXN-Water Bill,2777.01,Debit,Net Banking,Savings
+TXN1283,04/01/2025,Udemy,3301.15,Debit,Credit Card,Savings
+TXN0973,11/27/2025,POS-Refund,49604.52,Credit,Credit Card,Current
+TXN0628,14-03-2025,House Rent transaction,9860.95,Debit,Net Banking,Current
+TXN0633,15-11-2025,Payment to Zomato,1894.99,Debit,UPI,Savings
+TXN1307,04/30/2025,Restaurant,452.13,Debit,Net Banking,Savings
+TXN1249,05/11/2025,Ola transaction,2133.23,Debit,Debit Card,Savings
+TXN1477,13/07/2025,TXN-Reliance Fresh,1800.36,Debit,Credit Card,Savings
+TXN1255,2025-12-30,books,3836.34,Debit,Net Banking,Current
+TXN1399,09/11/2025,APOLLO PHARMACY,261.78,Debit,UPI,Current
+TXN0796,09/03/2025,POS-House Rent,14105.57,Debit,Net Banking,Savings
+TXN0646,2025-01-20,POS-Apollo Pharmacy,5969.96,Debit,Debit Card,Savings
+TXN1013,30-09-2025,Flipkart transaction,2556.66,Debit,UPI,Savings
+TXN0557,05-11-2025,TXN-BigBasket,1041.78,Debit,Net Banking,Current
+TXN0682,2025-06-07,BIGBASKET,4561.77,Debit,UPI,Savings
+TXN0578,11-02-2025,UPI/Uber/Payment,1865.74,Debit,UPI,Current
+TXN1110,01/13/2025,REFUND,32552.39,Credit,Net Banking,Current
+TXN1267,09/28/2025,UPI/Monthly Rent/Payment,12317.57,Debit,Net Banking,Savings
+TXN1184,18/07/2025,POS-Beauty Store,1241.0,Debit,Net Banking,Current
+TXN0525,10-06-2025,Payment to House Rent,11534.07,Debit,Debit Card,Savings
+TXN1060,18/12/2025,movie tickets,196.2,Debit,Credit Card,Savings
+TXN0541,28-07-2025,BESCOM,1562.78,Debit,Credit Card,Current
+TXN1195,2025-10-16,POS-House Rent,16897.65,Debit,Debit Card,Savings
+TXN0749,2025-11-06,Payment to Medical Store,3747.12,Debit,UPI,Savings
+TXN1402,07/15/2025,Salon,229.86,Debit,Net Banking,Savings
+TXN0485,12/13/2025,Zomato transaction,959.21,Debit,Debit Card,Savings
+TXN0096,12/09/2025,HOSPITAL,4838.52,Debit,Net Banking,Savings
+TXN1021,2025-03-27,UPI/Zomato/Payment,1931.26,Debit,UPI,Savings
+TXN0564,09/24/2025,Payment to Monthly Rent,12907.79,Debit,UPI,Savings
+TXN1265,30-05-2025,Payment to Salon,2240.4,Debit,Net Banking,Savings
+TXN0743,11/01/2025,IRCTC transaction,2795.18,Debit,UPI,Current
+TXN0864,12-04-2025,Salon transaction,1048.4,Debit,Debit Card,Savings
+TXN0892,21/05/2025,Spotify transaction,592.27,Debit,Net Banking,Savings
+TXN1039,2025-01-17,UPI/Myntra/Payment,6689.31,Debit,UPI,Current
+TXN0207,06/01/2025,Payment to Flipkart,6868.53,Debit,UPI,Savings
+TXN0393,06/01/2025,Course Fee,3363.49,Debit,UPI,Savings
+TXN0795,2025-08-31,TXN-Spotify,929.29,Debit,UPI,Current
+TXN0871,17/03/2025,TXN-BESCOM,3166.21,Debit,Debit Card,Current
+TXN0398,12/01/2025,Payment to IRCTC,2163.4,Debit,Net Banking,Savings
+TXN0767,07-01-2025,FLIPKART,6709.96,Debit,Net Banking,Current
+TXN1392,14/03/2025,Course Fee transaction,2658.61,Debit,Net Banking,Savings
+TXN1242,10/29/2025,BOOKS,2761.43,Debit,UPI,Current
+TXN1029,22-06-2025,TXN-Netflix,159.69,Debit,Net Banking,Current
+TXN0643,2025-09-19,Payment to Beauty Store,2422.23,Debit,Net Banking,Savings
+TXN0613,03-02-2025,reliance fresh,302.09,Debit,UPI,Current
+TXN0961,10/06/2025,Beauty Store,1258.02,Debit,Net Banking,Savings
+TXN0726,25-05-2025,POS-Uber,410.1,Debit,Net Banking,Current
+TXN0684,07/25/2025,MYNTRA,7639.37,Debit,Credit Card,Current
+TXN0099,2025-08-28,UPI/Restaurant/Payment,1616.86,Debit,Net Banking,Current
+TXN0805,11/12/2025,TXN-Ola,1649.83,Debit,UPI,Current
+TXN0407,11/29/2025,INTERNET BILL,2803.17,Debit,Credit Card,Current
+TXN0503,03/19/2025,TXN-IRCTC,2870.53,Debit,UPI,Savings
+TXN1072,30-06-2025,Medical Store transaction,5529.75,Debit,Debit Card,Savings
+TXN1057,2025-07-30,UPI/House Rent/Payment,19243.3,Debit,UPI,Savings
+TXN0930,11/16/2025,TXN-Udemy,1350.59,Debit,,Savings
+TXN0780,18/12/2025,TXN-Water Bill,2849.65,Debit,Net Banking,Current
+TXN0201,2025-08-11,Payment to Restaurant,129.08,Debit,Debit Card,Savings
+TXN0135,11-10-2025,POS-Salon,2039.88,Debit,UPI,Savings
+TXN1052,19-04-2025,BMTC transaction,3218.42,Debit,Credit Card,Current
+TXN0041,28/10/2025,TXN-Books,874.04,Debit,Debit Card,Savings
+TXN1018,09/13/2025,NETFLIX,372.47,Debit,UPI,Savings
+TXN0231,2025-09-30,UPI/BigBasket/Payment,2764.77,Debit,Credit Card,Current
+TXN0379,21/04/2025,Payment to Bank Interest,44853.65,Credit,Net Banking,Savings
+TXN0289,16-08-2025,Payment to Swiggy,1973.8,Debit,UPI,Current
+TXN0419,05/17/2025,TXN-Zomato,489.5,Debit,Debit Card,Current
+TXN0392,2025-02-05,Restaurant,1994.79,Debit,UPI,Current
+TXN0593,15-10-2025,Flipkart transaction,7144.08,Debit,Net Banking,Current
+TXN1163,06/05/2025,Payment to Monthly Rent,20374.97,Debit,Net Banking,Savings
+TXN1087,15/05/2025,POS-DMart,1066.85,Debit,Credit Card,Current
+TXN0648,27-06-2025,APOLLO PHARMACY,2998.0,Debit,Net Banking,Current
+TXN1153,16/09/2025,UPI/Freelance Payment/Payment,2058.7,Credit,UPI,Savings
+TXN1368,05/07/2025,Hospital,4009.72,Debit,Net Banking,Savings
+TXN0521,15-10-2025,Netflix,1297.98,Debit,Debit Card,Current
+TXN0065,2025-01-13,Payment to Bank Interest,"₹5,080.30",Credit,Net Banking,Current
+TXN0015,07/09/2025,POS-Netflix,226.85,Debit,Debit Card,Savings
+TXN1181,01/07/2025,Internet Bill transaction,706.2,Debit,Debit Card,Current
+TXN1065,18-02-2025,TXN-Salon,840.7,Debit,Credit Card,Savings
+TXN0493,25-03-2025,DMart,2403.15,Debit,Net Banking,Current
+TXN0380,2025-08-24,Ola,553.94,Debit,Credit Card,Current
+TXN0188,29-09-2025,POS-Salon,1598.42,Debit,Debit Card,Savings
+TXN0764,09/21/2025,Monthly Rent,24104.96,Debit,Debit Card,Current
+TXN0217,31-03-2025,Movie Tickets transaction,576.87,Debit,Debit Card,Savings
+TXN0792,07-09-2025,House Rent,20329.38,Debit,Debit Card,Savings
+TXN1077,2025-11-11,Netflix,870.13,Debit,UPI,Savings
+TXN0879,10/09/2025,POS-DMart,4767.1,Debit,Net Banking,Current
+TXN0338,12-02-2025,POS-Monthly Rent,12082.48,Debit,Debit Card,Savings
+TXN0720,15-01-2025,WATER BILL,3805.43,Debit,Debit Card,Current
+TXN0296,10-01-2025,Medical Store,5603.1,Debit,Net Banking,Current
+TXN1017,26/04/2025,UPI/Water Bill/Payment,2202.55,Debit,Net Banking,Current
+TXN1276,10-07-2025,NETFLIX,195.91,Debit,Credit Card,Savings
+TXN0456,19/10/2025,hospital,4325.46,Debit,Credit Card,Current
+TXN1433,07-12-2025,Payment to Books,2936.85,Debit,Net Banking,Current
+TXN0816,03/04/2025,movie tickets,571.8,Debit,Credit Card,Current
+TXN0270,11/08/2025,Water Bill transaction,2783.34,Debit,Net Banking,Current
+TXN0996,10/15/2025,UPI/Uber/Payment,532.04,Debit,Net Banking,Current
+TXN0202,27-05-2025,Payment to Books,4174.15,Debit,UPI,Current
+TXN0162,05/23/2025,UPI/Freelance Payment/Payment,22847.19,Credit,Net Banking,Current
+TXN0730,2025-06-30,Apollo Pharmacy transaction,5479.83,Debit,Net Banking,Savings
+TXN0402,2025-07-31,BEAUTY STORE,1572.07,Debit,Credit Card,Savings
+TXN0703,2025-06-13,UPI/Udemy/Payment,5286.32,Debit,Debit Card,Savings
+TXN1130,24-02-2025,Payment to Water Bill,3603.83,Debit,UPI,Savings
+TXN0566,2025-10-22,Monthly Salary transaction,36819.08,Credit,UPI,Current
+TXN1414,2025-06-03,Beauty Store transaction,213.09,Debit,Debit Card,Savings
+TXN1022,02-07-2025,UPI/IRCTC/Payment,1693.81,Debit,UPI,Current
+TXN1026,06/03/2025,bigbasket,1752.8,Debit,UPI,Current
+TXN1412,12/10/2025,Payment to Restaurant,1060.36,Debit,Net Banking,Savings
+TXN1105,04/14/2025,TXN-BESCOM,1211.58,Debit,UPI,Savings
+TXN0206,09/06/2025,Medical Store,5647.36,Debit,Credit Card,Savings
+TXN0035,03/08/2025,UPI/Swiggy/Payment,1089.59,Debit,Debit Card,Current
+TXN0776,2025-08-09,APOLLO PHARMACY,4759.22,Debit,UPI,Current
+TXN0509,2025-10-15,Payment to Spotify,481.22,Debit,Net Banking,Savings
+TXN1491,09/17/2025,UPI/Monthly Rent/Payment,14920.81,Debit,UPI,Savings
+TXN1391,04/09/2025,REFUND,5118.07,Credit,Credit Card,Savings
+TXN0092,21/06/2025,medical store,2741.92,Debit,Net Banking,Savings
+TXN1364,09-12-2025,ZOMATO,1463.39,Debit,Credit Card,Savings
+TXN0898,26-05-2025,Apollo Pharmacy transaction,2459.44,Debit,UPI,Current
+TXN0565,13-06-2025,Payment to Medical Store,4342.37,Debit,Credit Card,Current
+TXN1370,25-03-2025,TXN-Course Fee,7232.47,Debit,Credit Card,Savings
+TXN0777,07/02/2025,BIGBASKET,409.58,Debit,UPI,Current
+TXN0242,26/02/2025,FREELANCE PAYMENT,7251.14,Credit,Credit Card,Savings
+TXN0014,2025-07-07,UPI/Bank Interest/Payment,22298.53,Credit,Net Banking,Current
+TXN0316,2025-04-05,WATER BILL,833.72,Debit,Net Banking,Current
+TXN0601,08/11/2025,UPI/House Rent/Payment,22654.73,Debit,Credit Card,Current
+TXN0388,14-11-2025,POS-Myntra,8116.89,Debit,UPI,Current
+TXN1298,11/13/2025,beauty store,298.19,Debit,UPI,Savings
+TXN0167,27/02/2025,POS-Refund,2314.76,Credit,UPI,Savings
+TXN0841,06-05-2025,UPI/Salon/Payment,993.0,Debit,Net Banking,Current
+TXN0021,30-03-2025,POS-Netflix,1451.88,Debit,Debit Card,Savings
+TXN0647,02-03-2025,TXN-Apollo Pharmacy,1635.38,Debit,Debit Card,Current
+TXN1155,04/28/2025,Water Bill transaction,1583.43,Debit,Debit Card,Current
+TXN0832,06/10/2025,POS-Reliance Fresh,2634.73,Debit,Debit Card,Savings
+TXN1268,16/10/2025,Course Fee transaction,1272.24,Debit,Credit Card,Current
+TXN0563,09/10/2025,House Rent transaction,9160.24,Debit,UPI,Current
+TXN1476,04-10-2025,Payment to Hospital,2216.42,Debit,Debit Card,Savings
+TXN0687,06/04/2025,monthly salary,58880.58,Credit,UPI,Savings
+TXN0958,12-01-2025,POS-Restaurant,760.39,Debit,UPI,Current
+TXN0190,10/05/2025,BMTC,2933.66,Debit,Debit Card,Current
+TXN0976,19-09-2025,DMart,4613.08,Debit,Net Banking,Savings
+TXN0700,2025-04-30,UPI/Beauty Store/Payment,232.65,Debit,UPI,Current
+TXN0511,28-03-2025,POS-Swiggy,1959.97,Debit,UPI,Savings
+TXN1083,2025-09-25,monthly rent,23621.75,Debit,UPI,Current
+TXN0475,2025-07-01,POS-House Rent,22237.34,Debit,UPI,Savings
+TXN0857,08/08/2025,TXN-Zomato,402.65,Debit,UPI,Savings
+TXN0748,09/06/2025,Hospital,208.37,Debit,Credit Card,Savings
+TXN0253,2025-01-05,Payment to Medical Store,3128.62,Debit,Debit Card,Current
+TXN0022,2025-08-30,UPI/Myntra/Payment,4038.54,Debit,Debit Card,Current
+TXN1338,03/04/2025,OLA,1918.24,Debit,Credit Card,Savings
+TXN0460,07/19/2025,Apollo Pharmacy transaction,2599.22,Debit,Debit Card,Current
+TXN1185,2025-06-03,udemy,3524.71,Debit,Credit Card,Savings
+TXN0277,27-05-2025,netflix,1457.02,Debit,UPI,Savings
+TXN0956,2025-11-07,TXN-BESCOM,2818.39,Debit,UPI,Savings
+TXN1216,2025-09-27,DMart transaction,1346.22,Debit,Credit Card,Current
+TXN0386,03/11/2025,Payment to Course Fee,2193.87,Debit,UPI,Current
+TXN0806,14/01/2025,Monthly Salary,31131.63,Credit,Credit Card,Savings
+TXN1438,21/04/2025,UPI/Medical Store/Payment,4918.87,Debit,Debit Card,Current
+TXN0344,03-04-2025,POS-Salon,2922.02,Debit,Credit Card,Savings
+TXN0770,03/01/2025,TXN-Course Fee,613.81,Debit,UPI,Current
+TXN1333,28-03-2025,TXN-Movie Tickets,669.76,Debit,Debit Card,Savings
+TXN0131,02/07/2025,AMAZON,9795.26,Debit,UPI,Savings
+TXN0872,05/23/2025,BESCOM transaction,3568.7,Debit,Net Banking,Current
+TXN1124,02/07/2025,myntra,1918.79,Debit,Net Banking,Current
+TXN1397,01/23/2025,irctc,1309.52,Debit,Net Banking,Current
+TXN0088,2025-01-02,UPI/Apollo Pharmacy/Payment,3065.81,Debit,Net Banking,Current
+TXN1483,03/08/2025,House Rent transaction,20543.78,Debit,Credit Card,Current
+TXN0331,2025-09-04,DMart transaction,2713.29,Debit,Credit Card,Current
+TXN1239,17/09/2025,House Rent,21576.09,Debit,UPI,Current
+TXN0467,2025-05-13,TXN-DMart,4628.0,Debit,UPI,Savings
+TXN0122,04/09/2025,HOSPITAL,5844.62,Debit,UPI,Savings
+TXN1045,2025-09-21,Payment to Zomato,1800.72,Debit,Net Banking,Current
+TXN1096,2025-07-08,Books,6024.36,Debit,Net Banking,Savings
+TXN1131,09/11/2025,MYNTRA,5020.0,Debit,UPI,Current
+TXN1295,04/05/2025,Monthly Rent transaction,22099.71,Debit,Net Banking,Savings
+TXN0861,14/03/2025,Course Fee,996.71,Debit,Credit Card,Current
+TXN1460,2025-08-30,Movie Tickets transaction,1116.0,Debit,Debit Card,Savings
+TXN1127,03/12/2025,Payment to Medical Store,2937.74,Debit,Credit Card,Current
